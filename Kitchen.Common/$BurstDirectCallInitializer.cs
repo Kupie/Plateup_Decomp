@@ -1,0 +1,40 @@
+﻿using System;
+using Kitchen;
+using UnityEngine;
+
+// Token: 0x0200064D RID: 1613
+internal static class $BurstDirectCallInitializer
+{
+	// Token: 0x06001435 RID: 5173 RVA: 0x00052EEC File Offset: 0x000510EC
+	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterAssembliesLoaded)]
+	private static void Initialize()
+	{
+		MaintainStorageAppliances.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000000AC$BurstDirectCall();
+		MaintainStorageAppliances.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob1_RunWithoutJobSystem_000000B3$BurstDirectCall();
+		ManageRestrictedTransfers.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000000C2$BurstDirectCall();
+		UpdateForcedStackStorage.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000000D1$BurstDirectCall();
+		ApplianceInteractionView.UpdateView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob0_RunWithoutJobSystem_000000E4$BurstDirectCall();
+		UpdateApplianceView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob0_RunWithoutJobSystem_000000F9$BurstDirectCall();
+		UpdateApplianceView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob1_RunWithoutJobSystem_00000102$BurstDirectCall();
+		UpdateApplianceView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob2_RunWithoutJobSystem_0000010B$BurstDirectCall();
+		ItemHolderView.UpdateToolView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob0_RunWithoutJobSystem_00000141$BurstDirectCall();
+		ItemHolderView.UpdateView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob0_RunWithoutJobSystem_00000151$BurstDirectCall();
+		ItemStorageView.UpdateView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob0_RunWithoutJobSystem_00000162$BurstDirectCall();
+		ItemVariableStorageView.UpdateView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob0_RunWithoutJobSystem_00000178$BurstDirectCall();
+		UpdateSelectorProgress.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_0000023C$BurstDirectCall();
+		AttemptInteraction.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000273$BurstDirectCall();
+		PauseBlocksInteractions.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000002AD$BurstDirectCall();
+		DestroyDismissedPopups.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000004E4$BurstDirectCall();
+		SetupUserInputCaptures.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000512$BurstDirectCall();
+		SetupUserInputCaptures.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob1_RunWithoutJobSystem_0000051B$BurstDirectCall();
+		ItemView.UpdateItemView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob0_RunWithoutJobSystem_000007C3$BurstDirectCall();
+		ItemView.UpdateItemView.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob1_RunWithoutJobSystem_000007CC$BurstDirectCall();
+		UpdateLifetimes.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000C70$BurstDirectCall();
+		TileManager.Initialize$<>c__DisplayClass_BuildOccupanciesCache_LambdaJob0_RunWithoutJobSystem_00000C9F$BurstDirectCall();
+		TileManager.Initialize$<>c__DisplayClass_BuildOccupanciesCache_LambdaJob1_RunWithoutJobSystem_00000CA8$BurstDirectCall();
+		TileManager.Initialize$<>c__DisplayClass_BuildOccupanciesCache_LambdaJob2_RunWithoutJobSystem_00000CB1$BurstDirectCall();
+		EntityViewManager.Initialize$<>c__DisplayClass_AfterLoading_LambdaJob0_RunWithoutJobSystem_00000EAC$BurstDirectCall();
+		UpdateViewPositions.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob1_RunWithoutJobSystem_00000FC7$BurstDirectCall();
+		UpdateViewPositions.Initialize$<>c__DisplayClass_PopulateNewViewUpdates_LambdaJob2_RunWithoutJobSystem_00000FD0$BurstDirectCall();
+	}
+}

@@ -1,0 +1,44 @@
+﻿using System;
+using Kitchen;
+using Kitchen.ShopBuilder.Filters;
+using UnityEngine;
+
+// Token: 0x020002D7 RID: 727
+internal static class $BurstDirectCallInitializer
+{
+	// Token: 0x060008C7 RID: 2247 RVA: 0x0002BAF8 File Offset: 0x00029CF8
+	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterAssembliesLoaded)]
+	private static void Initialize()
+	{
+		DespawnCustomerGroups.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000032$BurstDirectCall();
+		ManagePlayerCanPickUp.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000000A4$BurstDirectCall();
+		DestroyItemsOvernight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000000D5$BurstDirectCall();
+		DestroyItemsOvernight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob1_RunWithoutJobSystem_000000DE$BurstDirectCall();
+		DestroyItemsOvernight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob2_RunWithoutJobSystem_000000E7$BurstDirectCall();
+		DestroyItemsOvernight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob3_RunWithoutJobSystem_000000F0$BurstDirectCall();
+		EmptyBinsAtNight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000102$BurstDirectCall();
+		ManageApplianceGhosts.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_0000011F$BurstDirectCall();
+		RemoveDynamicProvidersAtNight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000145$BurstDirectCall();
+		ReplaceLimitedProvidersAtNight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000153$BurstDirectCall();
+		RemoveShoesAtNight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_0000018A$BurstDirectCall();
+		RemoveShoesAtNight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob1_RunWithoutJobSystem_00000191$BurstDirectCall();
+		RemoveShoesAtGameOver.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_0000019F$BurstDirectCall();
+		RemoveToolsAtNight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000001AE$BurstDirectCall();
+		RemoveToolsAtGameOver.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000001BD$BurstDirectCall();
+		ResetAutomatedInteractorActiveIntervalAtStartOfDay.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000001D7$BurstDirectCall();
+		ResetAutomatedInteractorActiveIntervalAtStartOfNight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000001E5$BurstDirectCall();
+		UpdateAutomatedInteractorActiveIntervalAtDay.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000001F4$BurstDirectCall();
+		FixGameOverAppliancesAtNight.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000239$BurstDirectCall();
+		CleanUpGarden.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_0000024D$BurstDirectCall();
+		ClearUpgradedStatus.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_0000036B$BurstDirectCall();
+		UnlockDeskIterators.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000003A8$BurstDirectCall();
+		UnlockDeskIterators.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob1_RunWithoutJobSystem_000003AF$BurstDirectCall();
+		HandleUnlockChoice.Initialize$<>c__DisplayClass_CleanUpOrphanedSelectors_LambdaJob0_RunWithoutJobSystem_00000457$BurstDirectCall();
+		PreventDurationByCost.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_00000530$BurstDirectCall();
+		PreventDurationByCost.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob1_RunWithoutJobSystem_00000539$BurstDirectCall();
+		RerollShopAfterDuration.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_0000056D$BurstDirectCall();
+		SwitchChairAfterDuration.Initialize$<>c__DisplayClass_OnUpdate_LambdaJob0_RunWithoutJobSystem_000006A7$BurstDirectCall();
+		FilterByRequiredProcessOrIngredient.Initialize$<>c__DisplayClass_Filter_LambdaJob0_RunWithoutJobSystem_00000749$BurstDirectCall();
+		FilterByRequirements.Initialize$<>c__DisplayClass_Filter_LambdaJob0_RunWithoutJobSystem_0000075A$BurstDirectCall();
+	}
+}

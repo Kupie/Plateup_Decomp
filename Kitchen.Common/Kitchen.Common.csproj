@@ -1,0 +1,1075 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{75ADDEE1-892B-4A2A-BC07-36F50D218239}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Kitchen.Common</RootNamespace>
+    <AssemblyName>Kitchen.Common</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Cinemachine">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Cinemachine.dll</HintPath>
+    </Reference>
+    <Reference Include="Controllers">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Controllers.dll</HintPath>
+    </Reference>
+    <Reference Include="Kitchen.GameData">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Kitchen.GameData.dll</HintPath>
+    </Reference>
+    <Reference Include="Kitchen.Layouts">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Kitchen.Layouts.dll</HintPath>
+    </Reference>
+    <Reference Include="Kitchen.Networking">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Kitchen.Networking.dll</HintPath>
+    </Reference>
+    <Reference Include="Kitchen.Persistence">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Kitchen.Persistence.dll</HintPath>
+    </Reference>
+    <Reference Include="KitchenMods">
+      <HintPath>..\..\..\PlateUp_Data\Managed\KitchenMods.dll</HintPath>
+    </Reference>
+    <Reference Include="LiveSplit">
+      <HintPath>..\..\..\PlateUp_Data\Managed\LiveSplit.dll</HintPath>
+    </Reference>
+    <Reference Include="LogoMaker">
+      <HintPath>..\..\..\PlateUp_Data\Managed\LogoMaker.dll</HintPath>
+    </Reference>
+    <Reference Include="MessagePack">
+      <HintPath>..\..\..\PlateUp_Data\Managed\MessagePack.dll</HintPath>
+    </Reference>
+    <Reference Include="MessagePack.Annotations">
+      <HintPath>..\..\..\PlateUp_Data\Managed\MessagePack.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Microsoft.CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="NavMeshComponents">
+      <HintPath>..\..\..\PlateUp_Data\Managed\NavMeshComponents.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PlatformSettings">
+      <HintPath>..\..\..\PlateUp_Data\Managed\PlatformSettings.dll</HintPath>
+    </Reference>
+    <Reference Include="ShapesRuntime">
+      <HintPath>..\..\..\PlateUp_Data\Managed\ShapesRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Serialization">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Sirenix.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Sirenix.Utilities.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Animation.Rigging">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Animation.Rigging.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Burst.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Entities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Entities.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Jobs">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Jobs.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Properties">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Properties.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.AIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.VFXModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Utility">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Utility.dll</HintPath>
+    </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>..\..\..\PlateUp_Data\Managed\websocket-sharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="$BurstDirectCallInitializer.cs" />
+    <Compile Include="--A{00000002}.cs" />
+    <Compile Include="Code\Game\Common\TestLogoCreator.cs" />
+    <Compile Include="Kitchen\AbandonRestaurantPopup.cs" />
+    <Compile Include="Kitchen\AcceptIntoHolder.cs" />
+    <Compile Include="Kitchen\AcceptIntoIntoToolUser.cs" />
+    <Compile Include="Kitchen\AcceptIntoProvider.cs" />
+    <Compile Include="Kitchen\AcceptIntoProviderRefresh.cs" />
+    <Compile Include="Kitchen\AcceptIntoStorage.cs" />
+    <Compile Include="Kitchen\AcceptIntoToolStorage.cs" />
+    <Compile Include="Kitchen\AcceptMergeIntoHolder.cs" />
+    <Compile Include="Kitchen\AcceptRefillMergeIntoHolder.cs" />
+    <Compile Include="Kitchen\AccessibilityMenu.cs" />
+    <Compile Include="Kitchen\AchievementDistributionView.cs" />
+    <Compile Include="Kitchen\AchievementListMenu.cs" />
+    <Compile Include="Kitchen\AchievementManager.2.cs" />
+    <Compile Include="Kitchen\AchievementManager.cs" />
+    <Compile Include="Kitchen\Achievements.cs" />
+    <Compile Include="Kitchen\AchievementUnlockPopup.cs" />
+    <Compile Include="Kitchen\ActivateEffectsGroup.cs" />
+    <Compile Include="Kitchen\ActivateFullSavePopup.cs" />
+    <Compile Include="Kitchen\ActivatePlayerSpecificUIIndicators.cs" />
+    <Compile Include="Kitchen\ActivateSaveReload.cs" />
+    <Compile Include="Kitchen\AddNewViews.cs" />
+    <Compile Include="Kitchen\AdvancedMenu.cs" />
+    <Compile Include="Kitchen\AnimatedGenericObjectView.cs" />
+    <Compile Include="Kitchen\ApplianceInteractionSystem.cs" />
+    <Compile Include="Kitchen\ApplianceInteractionView.cs" />
+    <Compile Include="Kitchen\AppliancePatcher.cs" />
+    <Compile Include="Kitchen\ApplianceProcessReactionGroup.cs" />
+    <Compile Include="Kitchen\ApplianceView.cs" />
+    <Compile Include="Kitchen\ApplyEffectsGroup.cs" />
+    <Compile Include="Kitchen\ApplyItemTypeChanges.cs" />
+    <Compile Include="Kitchen\ApplyStateChangeEffectsGroup.cs" />
+    <Compile Include="Kitchen\AssetDirectory.cs" />
+    <Compile Include="Kitchen\AttachItemProperties.cs" />
+    <Compile Include="Kitchen\AttemptAutomatedInteraction.cs" />
+    <Compile Include="Kitchen\AttemptInteraction.cs" />
+    <Compile Include="Kitchen\AutoGlobalLocal.cs" />
+    <Compile Include="Kitchen\AutoLocal.cs" />
+    <Compile Include="Kitchen\BakeryDecorator.cs" />
+    <Compile Include="Kitchen\BanquetDecorator.cs" />
+    <Compile Include="Kitchen\BaseDismissableView.cs" />
+    <Compile Include="Kitchen\BaseGameplayLaunchMenu.cs" />
+    <Compile Include="Kitchen\BoolPreference.cs" />
+    <Compile Include="Kitchen\BridgeSearchGraph.cs" />
+    <Compile Include="Kitchen\BrokenApplianceMaterialSwap.cs" />
+    <Compile Include="Kitchen\BufferContainerSystem.cs" />
+    <Compile Include="Kitchen\BuildModeSwitch.cs" />
+    <Compile Include="Kitchen\BurstIncrementalViewSystemBase.cs" />
+    <Compile Include="Kitchen\CAcceptIntoStorage.cs" />
+    <Compile Include="Kitchen\CAcceptsResearchValue.cs" />
+    <Compile Include="Kitchen\CAchievementTracker.cs" />
+    <Compile Include="Kitchen\CAchievementUnlockEvent.cs" />
+    <Compile Include="Kitchen\CAddRunHeat.cs" />
+    <Compile Include="Kitchen\CAllowPlacingOver.cs" />
+    <Compile Include="Kitchen\CAppliance.cs" />
+    <Compile Include="Kitchen\CApplianceBlueprint.cs" />
+    <Compile Include="Kitchen\CApplianceSinkBin.cs" />
+    <Compile Include="Kitchen\CApplyDecor.cs" />
+    <Compile Include="Kitchen\CApplyingProcess.cs" />
+    <Compile Include="Kitchen\CardListMenu.cs" />
+    <Compile Include="Kitchen\CAttemptingInteraction.cs" />
+    <Compile Include="Kitchen\CAutomatedInteractor.cs" />
+    <Compile Include="Kitchen\CAutomatedInteractorProcessRestriction.cs" />
+    <Compile Include="Kitchen\CAutomatedInteractorRandomActiveInterval.cs" />
+    <Compile Include="Kitchen\CBeingActedOn.cs" />
+    <Compile Include="Kitchen\CBeingActedOnBy.cs" />
+    <Compile Include="Kitchen\CBeingGrabbed.cs" />
+    <Compile Include="Kitchen\CBeingLookedAt.cs" />
+    <Compile Include="Kitchen\CBlockPing.cs" />
+    <Compile Include="Kitchen\CBounds.cs" />
+    <Compile Include="Kitchen\CCapturedUserInput.cs" />
+    <Compile Include="Kitchen\CCaptureInput.cs" />
+    <Compile Include="Kitchen\CCapturePassthrough.cs" />
+    <Compile Include="Kitchen\CChangeDecorEvent.cs" />
+    <Compile Include="Kitchen\CChangeItemType.cs" />
+    <Compile Include="Kitchen\CColourByOwner.cs" />
+    <Compile Include="Kitchen\CColourSelector.cs" />
+    <Compile Include="Kitchen\CContractUpgrade.cs" />
+    <Compile Include="Kitchen\CCosmeticSelector.cs" />
+    <Compile Include="Kitchen\CCrate.cs" />
+    <Compile Include="Kitchen\CCrateAppliance.cs" />
+    <Compile Include="Kitchen\CCrateInbox.cs" />
+    <Compile Include="Kitchen\CCreateAppliance.cs" />
+    <Compile Include="Kitchen\CCreateItem.cs" />
+    <Compile Include="Kitchen\CCycleItemStorage.cs" />
+    <Compile Include="Kitchen\CDeactivateAtNight.cs" />
+    <Compile Include="Kitchen\CDeleteTransitionAfterFrames.cs" />
+    <Compile Include="Kitchen\CDemoLock.cs" />
+    <Compile Include="Kitchen\CDestroyAfterUsage.cs" />
+    <Compile Include="Kitchen\CDestroyApplianceAtDay.cs" />
+    <Compile Include="Kitchen\CDestroyApplianceAtNight.cs" />
+    <Compile Include="Kitchen\CDestroyWhenNotHolding.cs" />
+    <Compile Include="Kitchen\CDisableAppliance.cs" />
+    <Compile Include="Kitchen\CDisableAutomation.cs" />
+    <Compile Include="Kitchen\CDisconnectPlayerEvent.cs" />
+    <Compile Include="Kitchen\CDishUpgrade.cs" />
+    <Compile Include="Kitchen\CDisplaysCompostLevel.cs" />
+    <Compile Include="Kitchen\CDisplaysWaterLevel.cs" />
+    <Compile Include="Kitchen\CDoesNotOccupy.cs" />
+    <Compile Include="Kitchen\CDrawApplianceUsing.cs" />
+    <Compile Include="Kitchen\CDropFromStorage.cs" />
+    <Compile Include="Kitchen\CDurationTool.cs" />
+    <Compile Include="Kitchen\CDynamicItemProvider.cs" />
+    <Compile Include="Kitchen\CEffectCreator.cs" />
+    <Compile Include="Kitchen\CEndgameUnlock.cs" />
+    <Compile Include="Kitchen\CEquippableTool.cs" />
+    <Compile Include="Kitchen\CExpChange.cs" />
+    <Compile Include="Kitchen\CExpGrant.cs" />
+    <Compile Include="Kitchen\CExpViewer.cs" />
+    <Compile Include="Kitchen\CFillAtInterval.cs" />
+    <Compile Include="Kitchen\CFixedRotation.cs" />
+    <Compile Include="Kitchen\CForSale.cs" />
+    <Compile Include="Kitchen\CFranchiseItem.cs" />
+    <Compile Include="Kitchen\CFranchiseTier.cs" />
+    <Compile Include="Kitchen\CFrontDoorMarker.cs" />
+    <Compile Include="Kitchen\CGamePauseBlock.cs" />
+    <Compile Include="Kitchen\CGamePauseRequest.cs" />
+    <Compile Include="Kitchen\CGatherInput.cs" />
+    <Compile Include="Kitchen\CGenericChoicePopup.cs" />
+    <Compile Include="Kitchen\CGenericInputIndicator.cs" />
+    <Compile Include="Kitchen\CGenericInputIndicatorOffset.cs" />
+    <Compile Include="Kitchen\CGivesDecoration.cs" />
+    <Compile Include="Kitchen\CGranted.cs" />
+    <Compile Include="Kitchen\CGrantsActionAfterDay.cs" />
+    <Compile Include="Kitchen\CGrantsCardReroll.cs" />
+    <Compile Include="Kitchen\CGrantsCardSkip.cs" />
+    <Compile Include="Kitchen\CGrantsFirstDayShop.cs" />
+    <Compile Include="Kitchen\CGroupSelector.cs" />
+    <Compile Include="Kitchen\ChangeColour.cs" />
+    <Compile Include="Kitchen\ChangeModeGroup.cs" />
+    <Compile Include="Kitchen\CHasIndicator.cs" />
+    <Compile Include="Kitchen\CHeatChange.cs" />
+    <Compile Include="Kitchen\CHeatGrant.cs" />
+    <Compile Include="Kitchen\CHeldAppliance.cs" />
+    <Compile Include="Kitchen\CHeldBy.cs" />
+    <Compile Include="Kitchen\CHideView.cs" />
+    <Compile Include="Kitchen\CHolderFirstIfStorage.cs" />
+    <Compile Include="Kitchen\CHome.cs" />
+    <Compile Include="Kitchen\CInboxQueue.cs" />
+    <Compile Include="Kitchen\CIndicator.cs" />
+    <Compile Include="Kitchen\CInputData.cs" />
+    <Compile Include="Kitchen\CInputDevice.cs" />
+    <Compile Include="Kitchen\CInstantlyCompleteSplit.cs" />
+    <Compile Include="Kitchen\CInstantProcessTool.cs" />
+    <Compile Include="Kitchen\CInstantProcessToolOnCooldown.cs" />
+    <Compile Include="Kitchen\CInteractionProxy.cs" />
+    <Compile Include="Kitchen\CInteractionTransferProposal.cs" />
+    <Compile Include="Kitchen\CIsBroken.cs" />
+    <Compile Include="Kitchen\CIsInactive.cs" />
+    <Compile Include="Kitchen\CIsInteractive.cs" />
+    <Compile Include="Kitchen\CIsInteractor.cs" />
+    <Compile Include="Kitchen\CIsOnFire.cs" />
+    <Compile Include="Kitchen\CItem.cs" />
+    <Compile Include="Kitchen\CItemAreaSource.cs" />
+    <Compile Include="Kitchen\CItemHolder.cs" />
+    <Compile Include="Kitchen\CItemHolderFilter.cs" />
+    <Compile Include="Kitchen\CItemHolderOnlySpecificItem.cs" />
+    <Compile Include="Kitchen\CItemHolderPreventMergeIntoHeld.cs" />
+    <Compile Include="Kitchen\CItemHolderPreventTransfer.cs" />
+    <Compile Include="Kitchen\CItemProvider.cs" />
+    <Compile Include="Kitchen\CItemStorage.cs" />
+    <Compile Include="Kitchen\CItemStored.cs" />
+    <Compile Include="Kitchen\CItemTransferAccept.cs" />
+    <Compile Include="Kitchen\CItemTransferProposal.cs" />
+    <Compile Include="Kitchen\CItemTransferRestrictions.cs" />
+    <Compile Include="Kitchen\CItemUndergoingProcess.cs" />
+    <Compile Include="Kitchen\CJoiningPlayer.cs" />
+    <Compile Include="Kitchen\CLayoutAppliancePlacement.cs" />
+    <Compile Include="Kitchen\CLayoutFeature.cs" />
+    <Compile Include="Kitchen\CLayoutInfo.cs" />
+    <Compile Include="Kitchen\CLayoutOccupant.cs" />
+    <Compile Include="Kitchen\CLayoutRoomTile.cs" />
+    <Compile Include="Kitchen\CLayoutUpgrade.cs" />
+    <Compile Include="Kitchen\CLayoutView.cs" />
+    <Compile Include="Kitchen\CleanEvents.cs" />
+    <Compile Include="Kitchen\CleanOutdatedUpgrades.cs" />
+    <Compile Include="Kitchen\CleanUpGroup.cs" />
+    <Compile Include="Kitchen\CleanViews.cs" />
+    <Compile Include="Kitchen\ClearScene.cs" />
+    <Compile Include="Kitchen\ClearSceneFirstFrames.cs" />
+    <Compile Include="Kitchen\CLifetime.cs" />
+    <Compile Include="Kitchen\CLinkedView.cs" />
+    <Compile Include="Kitchen\CLocationChoice.cs" />
+    <Compile Include="Kitchen\CLocationPopupRequest.cs" />
+    <Compile Include="Kitchen\CLockHolderIfStorage.cs" />
+    <Compile Include="Kitchen\CMaintainInView.cs" />
+    <Compile Include="Kitchen\CMaintainWhenOutOfBounds.cs" />
+    <Compile Include="Kitchen\CMinimumMoney.cs" />
+    <Compile Include="Kitchen\CModifiers.cs" />
+    <Compile Include="Kitchen\CMustHaveWall.cs" />
+    <Compile Include="Kitchen\ColourBlindMode.cs" />
+    <Compile Include="Kitchen\CommandType.cs" />
+    <Compile Include="Kitchen\CommandUpdate.cs" />
+    <Compile Include="Kitchen\ComponentBinding.cs" />
+    <Compile Include="Kitchen\ComponentCache.cs" />
+    <Compile Include="Kitchen\ComponentListBinding.cs" />
+    <Compile Include="Kitchen\Components\AnimationSoundSource.cs" />
+    <Compile Include="Kitchen\Components\BaseSoundSource.cs" />
+    <Compile Include="Kitchen\Components\CollisionSoundSource.cs" />
+    <Compile Include="Kitchen\Components\HingeSoundSource.cs" />
+    <Compile Include="Kitchen\Components\MusicController.cs" />
+    <Compile Include="Kitchen\Components\MusicSource.cs" />
+    <Compile Include="Kitchen\Components\MusicState.cs" />
+    <Compile Include="Kitchen\Components\MusicTrack.cs" />
+    <Compile Include="Kitchen\Components\MusicTrackSet.cs" />
+    <Compile Include="Kitchen\Components\SingleSoundSource.cs" />
+    <Compile Include="Kitchen\Components\SoundCategory.cs" />
+    <Compile Include="Kitchen\Components\SoundSource.cs" />
+    <Compile Include="Kitchen\Components\VolumeManagement.cs" />
+    <Compile Include="Kitchen\ControlCommand.cs" />
+    <Compile Include="Kitchen\ControlsMenu.cs" />
+    <Compile Include="Kitchen\ConveyorDecorator.cs" />
+    <Compile Include="Kitchen\CountrysideDecorator.cs" />
+    <Compile Include="Kitchen\COutfitSelector.cs" />
+    <Compile Include="Kitchen\COwnedByPlayer.cs" />
+    <Compile Include="Kitchen\CPartialResearch.cs" />
+    <Compile Include="Kitchen\CPermanentlyBroken.cs" />
+    <Compile Include="Kitchen\CPersistentItem.cs" />
+    <Compile Include="Kitchen\CPersistentItemLocation.cs" />
+    <Compile Include="Kitchen\CPersistentItemSlot.cs" />
+    <Compile Include="Kitchen\CPersistentItemStorageLocation.cs" />
+    <Compile Include="Kitchen\CPersistThroughSceneChanges.cs" />
+    <Compile Include="Kitchen\CPlant.cs" />
+    <Compile Include="Kitchen\CPlantAssignRandomAppliance.cs" />
+    <Compile Include="Kitchen\CPlayer.cs" />
+    <Compile Include="Kitchen\CPlayerColour.cs" />
+    <Compile Include="Kitchen\CPlayerCosmetics.cs" />
+    <Compile Include="Kitchen\CPlayerDirtyShoes.cs" />
+    <Compile Include="Kitchen\CPlayerGenericPopup.cs" />
+    <Compile Include="Kitchen\CPlayerInstructionPopup.cs" />
+    <Compile Include="Kitchen\CPlayerPing.cs" />
+    <Compile Include="Kitchen\CPlayerSpawnLocation.cs" />
+    <Compile Include="Kitchen\CPopup.cs" />
+    <Compile Include="Kitchen\CPopupEndDayData.cs" />
+    <Compile Include="Kitchen\CPopupFloat.cs" />
+    <Compile Include="Kitchen\CPopupRecipe.cs" />
+    <Compile Include="Kitchen\CPopupSpeedrunCompleted.cs" />
+    <Compile Include="Kitchen\CPosition.cs" />
+    <Compile Include="Kitchen\CPreservedOvernight.cs" />
+    <Compile Include="Kitchen\CPreservePlayerPositionFlag.cs" />
+    <Compile Include="Kitchen\CPreventItemMerge.cs" />
+    <Compile Include="Kitchen\CPreventItemTransfer.cs" />
+    <Compile Include="Kitchen\CPreventToolStorageAccess.cs" />
+    <Compile Include="Kitchen\CPreventUse.cs" />
+    <Compile Include="Kitchen\CProcessTool.cs" />
+    <Compile Include="Kitchen\CProviderFillsOnAccept.cs" />
+    <Compile Include="Kitchen\CrateComponent.cs" />
+    <Compile Include="Kitchen\CrateView.cs" />
+    <Compile Include="Kitchen\CreateEdgeBlockers.cs" />
+    <Compile Include="Kitchen\CreateNewAppliances.cs" />
+    <Compile Include="Kitchen\CreateNewItems.cs" />
+    <Compile Include="Kitchen\CreateSceneAutosaveLoad.cs" />
+    <Compile Include="Kitchen\CreateVersionOverlay.cs" />
+    <Compile Include="Kitchen\CreateViewData.cs" />
+    <Compile Include="Kitchen\CreationGroup.cs" />
+    <Compile Include="Kitchen\CreditsMainMenu.cs" />
+    <Compile Include="Kitchen\CRefreshesFlowerProviders.cs" />
+    <Compile Include="Kitchen\CRefreshesProviderQuantity.cs" />
+    <Compile Include="Kitchen\CRefreshesSpecificProvider.cs" />
+    <Compile Include="Kitchen\CRefreshView.cs" />
+    <Compile Include="Kitchen\CRemoveGenericInputIndicator.cs" />
+    <Compile Include="Kitchen\CRemoveView.cs" />
+    <Compile Include="Kitchen\CRequestItemOf.cs" />
+    <Compile Include="Kitchen\CRequestPracticeMode.cs" />
+    <Compile Include="Kitchen\CRequestQuitEvent.cs" />
+    <Compile Include="Kitchen\CRequestSave.cs" />
+    <Compile Include="Kitchen\CRequiresGenericInputIndicator.cs" />
+    <Compile Include="Kitchen\CRequiresSpecificRefresher.cs" />
+    <Compile Include="Kitchen\CRequiresView.cs" />
+    <Compile Include="Kitchen\CResearchValue.cs" />
+    <Compile Include="Kitchen\CReturnItem.cs" />
+    <Compile Include="Kitchen\CRichPresenceData.cs" />
+    <Compile Include="Kitchen\CRoadMarker.cs" />
+    <Compile Include="Kitchen\CSatisfyAnyOrder.cs" />
+    <Compile Include="Kitchen\CSceneChangeData.cs" />
+    <Compile Include="Kitchen\CSceneFirstFrame.cs" />
+    <Compile Include="Kitchen\CSeedling.cs" />
+    <Compile Include="Kitchen\CSeedlingNursery.cs" />
+    <Compile Include="Kitchen\CSelectorActivated.cs" />
+    <Compile Include="Kitchen\CSelectorEnabled.cs" />
+    <Compile Include="Kitchen\CSetPlayerProfile.cs" />
+    <Compile Include="Kitchen\CSetting.cs" />
+    <Compile Include="Kitchen\CSettingDish.cs" />
+    <Compile Include="Kitchen\CSettingSelector.cs" />
+    <Compile Include="Kitchen\CSettingUpgrade.cs" />
+    <Compile Include="Kitchen\CShoeEffect.cs" />
+    <Compile Include="Kitchen\CShoeSelector.cs" />
+    <Compile Include="Kitchen\CShowApplianceInfo.cs" />
+    <Compile Include="Kitchen\CShowSeed.cs" />
+    <Compile Include="Kitchen\CSite.cs" />
+    <Compile Include="Kitchen\CSlowPlayer.cs" />
+    <Compile Include="Kitchen\CSoundEvent.cs" />
+    <Compile Include="Kitchen\CSpeedrun.cs" />
+    <Compile Include="Kitchen\CSpeedrunBoard.cs" />
+    <Compile Include="Kitchen\CSplittableItem.cs" />
+    <Compile Include="Kitchen\CSplittableItemSurrogate.cs" />
+    <Compile Include="Kitchen\CStartingItem.cs" />
+    <Compile Include="Kitchen\CStartingName.cs" />
+    <Compile Include="Kitchen\CStartingPlant.cs" />
+    <Compile Include="Kitchen\CStatic.cs" />
+    <Compile Include="Kitchen\CStoredBy.cs" />
+    <Compile Include="Kitchen\CSubUpgrade.cs" />
+    <Compile Include="Kitchen\CToolClean.cs" />
+    <Compile Include="Kitchen\CToolInteractionMemory.cs" />
+    <Compile Include="Kitchen\CToolInUse.cs" />
+    <Compile Include="Kitchen\CToolStorage.cs" />
+    <Compile Include="Kitchen\CToolStorageNoTools.cs" />
+    <Compile Include="Kitchen\CToolStorageOnlySameItem.cs" />
+    <Compile Include="Kitchen\CToolUser.cs" />
+    <Compile Include="Kitchen\CTransferRequiresUnblockedEntity.cs" />
+    <Compile Include="Kitchen\CTriggerFullSaveLoad.cs" />
+    <Compile Include="Kitchen\CTriggerLeaveHappy.cs" />
+    <Compile Include="Kitchen\CTriggerLeftoverCurrentMeal.cs" />
+    <Compile Include="Kitchen\CTriggerOrderReset.cs" />
+    <Compile Include="Kitchen\CTriggerPatienceReset.cs" />
+    <Compile Include="Kitchen\CTriggerPlayerSpecificUI.cs" />
+    <Compile Include="Kitchen\CTriggerPracticeMode.cs" />
+    <Compile Include="Kitchen\CTriggerTutorial.cs" />
+    <Compile Include="Kitchen\CUnplacedPlayer.cs" />
+    <Compile Include="Kitchen\CUnsellableAppliance.cs" />
+    <Compile Include="Kitchen\CUpgrade.cs" />
+    <Compile Include="Kitchen\CUpgradeAdvancedBuildMode.cs" />
+    <Compile Include="Kitchen\CUpgradeDishCabinet.cs" />
+    <Compile Include="Kitchen\CUpgradeExtraDish.cs" />
+    <Compile Include="Kitchen\CUpgradeExtraLayout.cs" />
+    <Compile Include="Kitchen\CUpgradeHasGarage.cs" />
+    <Compile Include="Kitchen\CUpgradesTracker.cs" />
+    <Compile Include="Kitchen\CUserGeneratedContentInput.cs" />
+    <Compile Include="Kitchen\CustomerStateChangesBarrier.cs" />
+    <Compile Include="Kitchen\CViewDirectory.cs" />
+    <Compile Include="Kitchen\CycleStorageAppliance.cs" />
+    <Compile Include="Kitchen\DebugDrawing\DebugDraw.cs" />
+    <Compile Include="Kitchen\DebuggingMainMenu.cs" />
+    <Compile Include="Kitchen\DebugTransfers.cs" />
+    <Compile Include="Kitchen\Decorator.cs" />
+    <Compile Include="Kitchen\DeferredEntityContext.cs" />
+    <Compile Include="Kitchen\DeleteProfileMenu.cs" />
+    <Compile Include="Kitchen\DemoSwitch.cs" />
+    <Compile Include="Kitchen\DestroyDismissedPopups.cs" />
+    <Compile Include="Kitchen\DestroyOrphanedIndicators.cs" />
+    <Compile Include="Kitchen\DestroyViewData.cs" />
+    <Compile Include="Kitchen\DestroyWhenNotHolding.cs" />
+    <Compile Include="Kitchen\DestructionGroup.cs" />
+    <Compile Include="Kitchen\DestructionGroupBarrier.cs" />
+    <Compile Include="Kitchen\DetermineEffectsGroup.cs" />
+    <Compile Include="Kitchen\DeterminePlayerSpeed.cs" />
+    <Compile Include="Kitchen\DetermineShoeBonus.cs" />
+    <Compile Include="Kitchen\DifficultyHelpers.cs" />
+    <Compile Include="Kitchen\DiningDecorator.cs" />
+    <Compile Include="Kitchen\DisplayVersion.cs" />
+    <Compile Include="Kitchen\Door.cs" />
+    <Compile Include="Kitchen\DoorController.cs" />
+    <Compile Include="Kitchen\DurationLocks.cs" />
+    <Compile Include="Kitchen\DynamicBufferExtensions.cs" />
+    <Compile Include="Kitchen\ECB.cs" />
+    <Compile Include="Kitchen\EffectsGroup.cs" />
+    <Compile Include="Kitchen\EndOfDayProgressionGroup.cs" />
+    <Compile Include="Kitchen\EndOfFrameGroup.cs" />
+    <Compile Include="Kitchen\EndSimBarrier.cs" />
+    <Compile Include="Kitchen\EndTimerSystem.cs" />
+    <Compile Include="Kitchen\EnsureAchievementMarker.cs" />
+    <Compile Include="Kitchen\EnsureBasicUpgrades.cs" />
+    <Compile Include="Kitchen\EnsureLevel.cs" />
+    <Compile Include="Kitchen\EnsurePlayerBodyOutfit.cs" />
+    <Compile Include="Kitchen\EntityContext.cs" />
+    <Compile Include="Kitchen\EntityContextUtilitySystem.cs" />
+    <Compile Include="Kitchen\EntityData.cs" />
+    <Compile Include="Kitchen\EntityDataEnumerator.cs" />
+    <Compile Include="Kitchen\EntityLookup.2.cs" />
+    <Compile Include="Kitchen\EntityLookup.cs" />
+    <Compile Include="Kitchen\EntityManagerExtensions.cs" />
+    <Compile Include="Kitchen\EntityQueryExtensions.cs" />
+    <Compile Include="Kitchen\EntityUpdate.cs" />
+    <Compile Include="Kitchen\EntityViewManager.cs" />
+    <Compile Include="Kitchen\ErrorMenu.cs" />
+    <Compile Include="Kitchen\FadeAtNight.cs" />
+    <Compile Include="Kitchen\FarmDecorator.cs" />
+    <Compile Include="Kitchen\FilterModesAttribute.cs" />
+    <Compile Include="Kitchen\FixedWorldRotation.cs" />
+    <Compile Include="Kitchen\FlagSorter.cs" />
+    <Compile Include="Kitchen\FloatInterpolator.cs" />
+    <Compile Include="Kitchen\FloatPreference.cs" />
+    <Compile Include="Kitchen\Font.cs" />
+    <Compile Include="Kitchen\GameCreator.cs" />
+    <Compile Include="Kitchen\GameInfo.cs" />
+    <Compile Include="Kitchen\GameObjectExtensions.cs" />
+    <Compile Include="Kitchen\GameObjectListBinding.cs" />
+    <Compile Include="Kitchen\GameOptionsMenu.cs" />
+    <Compile Include="Kitchen\GameSetupMode.cs" />
+    <Compile Include="Kitchen\GameTransitionsCleanupGroup.cs" />
+    <Compile Include="Kitchen\GameTransitionsCreateGroup.cs" />
+    <Compile Include="Kitchen\GenericChoiceDecision.cs" />
+    <Compile Include="Kitchen\GenericChoicePopupManager.cs" />
+    <Compile Include="Kitchen\GenericChoiceType.cs" />
+    <Compile Include="Kitchen\GenericChoiceView.cs" />
+    <Compile Include="Kitchen\GenericObjectView.cs" />
+    <Compile Include="Kitchen\GenericPopupView.cs" />
+    <Compile Include="Kitchen\GenericPromptIndicatorView.cs" />
+    <Compile Include="Kitchen\GenericSystemBase.cs" />
+    <Compile Include="Kitchen\GlobalLocalisationExtensions.cs" />
+    <Compile Include="Kitchen\GrantExp.cs" />
+    <Compile Include="Kitchen\GraphicsMenu.cs" />
+    <Compile Include="Kitchen\GreenhouseHelpers.cs" />
+    <Compile Include="Kitchen\GroupedEntityCommandBufferSystem.cs" />
+    <Compile Include="Kitchen\GroupSelectorView.cs" />
+    <Compile Include="Kitchen\HalloweenDecorator.cs" />
+    <Compile Include="Kitchen\HandleCommandLine.cs" />
+    <Compile Include="Kitchen\HeatDisplay.cs" />
+    <Compile Include="Kitchen\HighPriorityInteractionGroup.cs" />
+    <Compile Include="Kitchen\HolderHelpers.cs" />
+    <Compile Include="Kitchen\HoldPointContainer.cs" />
+    <Compile Include="Kitchen\HueyCInputDataSurrogate.cs" />
+    <Compile Include="Kitchen\HueyInputState.cs" />
+    <Compile Include="Kitchen\IAcceptTransfers.cs" />
+    <Compile Include="Kitchen\IAchievementSystem.cs" />
+    <Compile Include="Kitchen\ICommandData.cs" />
+    <Compile Include="Kitchen\ICommandUpdate.cs" />
+    <Compile Include="Kitchen\IDismissableResponse.cs" />
+    <Compile Include="Kitchen\IHandleStateUpdates.cs" />
+    <Compile Include="Kitchen\IItemSpecificView.cs" />
+    <Compile Include="Kitchen\ILateUpdateRouter.cs" />
+    <Compile Include="Kitchen\ImageFromURL.cs" />
+    <Compile Include="Kitchen\IManagedPopupData.cs" />
+    <Compile Include="Kitchen\IncrementalViewSystemBase.cs" />
+    <Compile Include="Kitchen\IndicatorManager.cs" />
+    <Compile Include="Kitchen\INetworkData.cs" />
+    <Compile Include="Kitchen\INetworkDataList.cs" />
+    <Compile Include="Kitchen\InfoManagerPeerDetail.cs" />
+    <Compile Include="Kitchen\InfoManagerPlayerDetail.cs" />
+    <Compile Include="Kitchen\InfoManagerResponseData.cs" />
+    <Compile Include="Kitchen\InfoManagerResponseUpdate.cs" />
+    <Compile Include="Kitchen\InfoManagerUpdateView.cs" />
+    <Compile Include="Kitchen\InfoManagerViewData.cs" />
+    <Compile Include="Kitchen\InputIdentifier.cs" />
+    <Compile Include="Kitchen\InputIndicatorMessage.cs" />
+    <Compile Include="Kitchen\InputQueue.cs" />
+    <Compile Include="Kitchen\InstantInterpolator.cs" />
+    <Compile Include="Kitchen\InteractionData.cs" />
+    <Compile Include="Kitchen\InteractionGroup.cs" />
+    <Compile Include="Kitchen\InteractionMode.cs" />
+    <Compile Include="Kitchen\InteractionRedirect.cs" />
+    <Compile Include="Kitchen\InteractionResult.cs" />
+    <Compile Include="Kitchen\InteractionSystem.cs" />
+    <Compile Include="Kitchen\InteractionType.cs" />
+    <Compile Include="Kitchen\InterfaceObjectView.cs" />
+    <Compile Include="Kitchen\InterpolateSplittableView.cs" />
+    <Compile Include="Kitchen\Interpolator.cs" />
+    <Compile Include="Kitchen\IntPreference.cs" />
+    <Compile Include="Kitchen\IntVector3.cs" />
+    <Compile Include="Kitchen\IObjectView.cs" />
+    <Compile Include="Kitchen\IPackSaved.cs" />
+    <Compile Include="Kitchen\IPreference.cs" />
+    <Compile Include="Kitchen\IResponseData.cs" />
+    <Compile Include="Kitchen\IResponsiveObject.cs" />
+    <Compile Include="Kitchen\IRollUp.cs" />
+    <Compile Include="Kitchen\IRollUpCombine.cs" />
+    <Compile Include="Kitchen\ISendTransfers.cs" />
+    <Compile Include="Kitchen\ISpecificViewData.cs" />
+    <Compile Include="Kitchen\ISpecificViewResponse.cs" />
+    <Compile Include="Kitchen\IStatistic.2.cs" />
+    <Compile Include="Kitchen\IStatistic.cs" />
+    <Compile Include="Kitchen\ItemAcceptStatus.cs" />
+    <Compile Include="Kitchen\ItemComponentHelpers.cs" />
+    <Compile Include="Kitchen\ItemExtensions.cs" />
+    <Compile Include="Kitchen\ItemGroupView.cs" />
+    <Compile Include="Kitchen\ItemHelpers.cs" />
+    <Compile Include="Kitchen\ItemHolderView.cs" />
+    <Compile Include="Kitchen\ItemInteractionSystem.cs" />
+    <Compile Include="Kitchen\ItemMergeCacheKey.cs" />
+    <Compile Include="Kitchen\ItemProperties.cs" />
+    <Compile Include="Kitchen\ItemReference.cs" />
+    <Compile Include="Kitchen\ItemRequestHolder.cs" />
+    <Compile Include="Kitchen\ItemStorageView.cs" />
+    <Compile Include="Kitchen\ItemTransferAccept.cs" />
+    <Compile Include="Kitchen\ItemTransferEarlyPrune.cs" />
+    <Compile Include="Kitchen\ItemTransferGroup.cs" />
+    <Compile Include="Kitchen\ItemTransferLatePrune.cs" />
+    <Compile Include="Kitchen\ItemTransferPostResolve.cs" />
+    <Compile Include="Kitchen\ItemTransferPropose.cs" />
+    <Compile Include="Kitchen\ItemTransferResolve.cs" />
+    <Compile Include="Kitchen\ItemTransferSetup.cs" />
+    <Compile Include="Kitchen\ItemTransferStatus.cs" />
+    <Compile Include="Kitchen\ItemVariableStorageView.cs" />
+    <Compile Include="Kitchen\ItemView.cs" />
+    <Compile Include="Kitchen\IUpdatableObject.cs" />
+    <Compile Include="Kitchen\IValueInterpolator.cs" />
+    <Compile Include="Kitchen\IViewData.cs" />
+    <Compile Include="Kitchen\IViewModifier.cs" />
+    <Compile Include="Kitchen\IViewResponseData.cs" />
+    <Compile Include="Kitchen\IViewRouter.cs" />
+    <Compile Include="Kitchen\Jitter.cs" />
+    <Compile Include="Kitchen\KickReason.cs" />
+    <Compile Include="Kitchen\KickUserData.cs" />
+    <Compile Include="Kitchen\KitchenArchetype.cs" />
+    <Compile Include="Kitchen\KitchenBootstrap.cs" />
+    <Compile Include="Kitchen\KitchenDecorator.cs" />
+    <Compile Include="Kitchen\LayoutBuilder.cs" />
+    <Compile Include="Kitchen\LayoutDecorator.cs" />
+    <Compile Include="Kitchen\LayoutDecorMap.cs" />
+    <Compile Include="Kitchen\LayoutDecorView.cs" />
+    <Compile Include="Kitchen\LayoutExtensions.cs" />
+    <Compile Include="Kitchen\LayoutMapGenerator.cs" />
+    <Compile Include="Kitchen\LayoutMaterialSet.cs" />
+    <Compile Include="Kitchen\LayoutSampleView.cs" />
+    <Compile Include="Kitchen\LayoutView.cs" />
+    <Compile Include="Kitchen\LeaveTutorialPopup.cs" />
+    <Compile Include="Kitchen\LineBetween.cs" />
+    <Compile Include="Kitchen\ListExtensions.cs" />
+    <Compile Include="Kitchen\LoadProfileMenu.cs" />
+    <Compile Include="Kitchen\LocalePreference.cs" />
+    <Compile Include="Kitchen\LocalInputRouter.cs" />
+    <Compile Include="Kitchen\LocalisationSpecific.cs" />
+    <Compile Include="Kitchen\LocalMenuView.cs" />
+    <Compile Include="Kitchen\LocalViewRouter.cs" />
+    <Compile Include="Kitchen\LowPriorityInteractionGroup.cs" />
+    <Compile Include="Kitchen\MainMenu.cs" />
+    <Compile Include="Kitchen\MainMenuAction.cs" />
+    <Compile Include="Kitchen\MainMenuState.cs" />
+    <Compile Include="Kitchen\MainMenuSubmenu.cs" />
+    <Compile Include="Kitchen\MainMenuView.cs" />
+    <Compile Include="Kitchen\MaintainInViewData.cs" />
+    <Compile Include="Kitchen\MaintainStorageAppliances.cs" />
+    <Compile Include="Kitchen\MaintainUIBounds.cs" />
+    <Compile Include="Kitchen\MaintainViewBounds.cs" />
+    <Compile Include="Kitchen\MakePing.cs" />
+    <Compile Include="Kitchen\ManageGenericPromptIndicators.cs" />
+    <Compile Include="Kitchen\ManageHiddenViews.cs" />
+    <Compile Include="Kitchen\ManagePopups.cs" />
+    <Compile Include="Kitchen\ManageProfileEditors.cs" />
+    <Compile Include="Kitchen\ManageProfileMenu.cs" />
+    <Compile Include="Kitchen\ManageRestrictedTransfers.cs" />
+    <Compile Include="Kitchen\ManageRichPresence.cs" />
+    <Compile Include="Kitchen\ManageTransitions.cs" />
+    <Compile Include="Kitchen\MarkAcceptedTransfers.cs" />
+    <Compile Include="Kitchen\MathsHelpers.cs" />
+    <Compile Include="Kitchen\MemoryManager.cs" />
+    <Compile Include="Kitchen\MemoryManagerHandle.cs" />
+    <Compile Include="Kitchen\Menu.cs" />
+    <Compile Include="Kitchen\MenuAction.cs" />
+    <Compile Include="Kitchen\MenuBackgroundItemScroller.cs" />
+    <Compile Include="Kitchen\MergeCondition.cs" />
+    <Compile Include="Kitchen\MergeConditionHelpers.cs" />
+    <Compile Include="Kitchen\MessageIdentifier.cs" />
+    <Compile Include="Kitchen\MessageQueue.cs" />
+    <Compile Include="Kitchen\MessageType.cs" />
+    <Compile Include="Kitchen\MiniUnlockCardElement.cs" />
+    <Compile Include="Kitchen\Mirror.cs" />
+    <Compile Include="Kitchen\ModuleDirectory.cs" />
+    <Compile Include="Kitchen\Modules\AchievementElement.cs" />
+    <Compile Include="Kitchen\Modules\AchievementStateFilter.cs" />
+    <Compile Include="Kitchen\Modules\AchievementViewerElement.cs" />
+    <Compile Include="Kitchen\Modules\ButtonElement.cs" />
+    <Compile Include="Kitchen\Modules\CardScrollerElement.cs" />
+    <Compile Include="Kitchen\Modules\CharacterInputElement.cs" />
+    <Compile Include="Kitchen\Modules\ColourGrid.cs" />
+    <Compile Include="Kitchen\Modules\ColourGridMenu.cs" />
+    <Compile Include="Kitchen\Modules\ColourSelectorElement.cs" />
+    <Compile Include="Kitchen\Modules\ConsentElement.cs" />
+    <Compile Include="Kitchen\Modules\ConsentElementTick.cs" />
+    <Compile Include="Kitchen\Modules\ControlRebindElement.cs" />
+    <Compile Include="Kitchen\Modules\CosmeticGridMenu.cs" />
+    <Compile Include="Kitchen\Modules\CosmeticSelectorElement.cs" />
+    <Compile Include="Kitchen\Modules\CreditsElement.cs" />
+    <Compile Include="Kitchen\Modules\Data\GameCredit.cs" />
+    <Compile Include="Kitchen\Modules\DeckCardTypeFilter.cs" />
+    <Compile Include="Kitchen\Modules\DeckFilter.cs" />
+    <Compile Include="Kitchen\Modules\DeckGroupFilter.cs" />
+    <Compile Include="Kitchen\Modules\DeckViewerElement.cs" />
+    <Compile Include="Kitchen\Modules\DecorationBonusElement.cs" />
+    <Compile Include="Kitchen\Modules\DecorationBonusSetElement.cs" />
+    <Compile Include="Kitchen\Modules\DecorationSetElement.cs" />
+    <Compile Include="Kitchen\Modules\DecorationValueElement.cs" />
+    <Compile Include="Kitchen\Modules\Direction.cs" />
+    <Compile Include="Kitchen\Modules\Element.cs" />
+    <Compile Include="Kitchen\Modules\ElementStyle.cs" />
+    <Compile Include="Kitchen\Modules\FilterHelpers.cs" />
+    <Compile Include="Kitchen\Modules\GenericGridMenu.cs" />
+    <Compile Include="Kitchen\Modules\GenericPaginatedGridMenu.cs" />
+    <Compile Include="Kitchen\Modules\GridItemCosmetic.cs" />
+    <Compile Include="Kitchen\Modules\GridItemDish.cs" />
+    <Compile Include="Kitchen\Modules\GridItemNavigation.cs" />
+    <Compile Include="Kitchen\Modules\GridMenu.2.cs" />
+    <Compile Include="Kitchen\Modules\GridMenu.cs" />
+    <Compile Include="Kitchen\Modules\GridMenuColourConfig.cs" />
+    <Compile Include="Kitchen\Modules\GridMenuConfig.cs" />
+    <Compile Include="Kitchen\Modules\GridMenuCosmeticConfig.cs" />
+    <Compile Include="Kitchen\Modules\GridMenuElement.cs" />
+    <Compile Include="Kitchen\Modules\GridMenuGenericConfig.cs" />
+    <Compile Include="Kitchen\Modules\GridMenuMiniElement.cs" />
+    <Compile Include="Kitchen\Modules\GridMenuNavigationConfig.cs" />
+    <Compile Include="Kitchen\Modules\GridMenuPaginatedGenericConfig.cs" />
+    <Compile Include="Kitchen\Modules\GridNavigationElement.cs" />
+    <Compile Include="Kitchen\Modules\HeadingElement.cs" />
+    <Compile Include="Kitchen\Modules\IActivateModule.cs" />
+    <Compile Include="Kitchen\Modules\IconElement.cs" />
+    <Compile Include="Kitchen\Modules\IconSetElement.cs" />
+    <Compile Include="Kitchen\Modules\IFade.cs" />
+    <Compile Include="Kitchen\Modules\IGridItem.cs" />
+    <Compile Include="Kitchen\Modules\IInput.cs" />
+    <Compile Include="Kitchen\Modules\IModule.cs" />
+    <Compile Include="Kitchen\Modules\InfoBoxElement.cs" />
+    <Compile Include="Kitchen\Modules\InfoTextElement.cs" />
+    <Compile Include="Kitchen\Modules\InputPromptAnimation.cs" />
+    <Compile Include="Kitchen\Modules\InputPromptElement.cs" />
+    <Compile Include="Kitchen\Modules\LabelElement.cs" />
+    <Compile Include="Kitchen\Modules\LargeMessageElement.cs" />
+    <Compile Include="Kitchen\Modules\MenuModule.cs" />
+    <Compile Include="Kitchen\Modules\ModuleGrid.cs" />
+    <Compile Include="Kitchen\Modules\ModuleInstance.cs" />
+    <Compile Include="Kitchen\Modules\ModuleList.cs" />
+    <Compile Include="Kitchen\Modules\ModuleSet.cs" />
+    <Compile Include="Kitchen\Modules\MoneyDisplayRow.cs" />
+    <Compile Include="Kitchen\Modules\MouseElement.cs" />
+    <Compile Include="Kitchen\Modules\NavigationGridMenu.cs" />
+    <Compile Include="Kitchen\Modules\PanelElement.cs" />
+    <Compile Include="Kitchen\Modules\PlayerElement.cs" />
+    <Compile Include="Kitchen\Modules\PlayerRowElement.cs" />
+    <Compile Include="Kitchen\Modules\PromptedButtonModule.cs" />
+    <Compile Include="Kitchen\Modules\RecipeViewElement.cs" />
+    <Compile Include="Kitchen\Modules\RemapElement.cs" />
+    <Compile Include="Kitchen\Modules\SeedInputElement.cs" />
+    <Compile Include="Kitchen\Modules\SelectElement.cs" />
+    <Compile Include="Kitchen\Modules\SpacerElement.cs" />
+    <Compile Include="Kitchen\Modules\SpinnerElement.cs" />
+    <Compile Include="Kitchen\Modules\TextElement.cs" />
+    <Compile Include="Kitchen\Modules\TextPanelElement.cs" />
+    <Compile Include="Kitchen\Modules\ViewerElement.cs" />
+    <Compile Include="Kitchen\MovePlayersIntoBounds.cs" />
+    <Compile Include="Kitchen\MoveUnplacedPlayers.cs" />
+    <Compile Include="Kitchen\MultiplayerLoadingMenu.cs" />
+    <Compile Include="Kitchen\MultiplayerMainMenu.cs" />
+    <Compile Include="Kitchen\MultiplayerMenu.cs" />
+    <Compile Include="Kitchen\MuteSoundsWhenPaused.cs" />
+    <Compile Include="Kitchen\NetworkDebugView.cs" />
+    <Compile Include="Kitchen\NetworkPeerInformation.cs" />
+    <Compile Include="Kitchen\NetworkRouter.cs" />
+    <Compile Include="Kitchen\NightSwitch.cs" />
+    <Compile Include="Kitchen\NonCulledText.cs" />
+    <Compile Include="Kitchen\NullType.cs" />
+    <Compile Include="Kitchen\ObjectsSplittableView.cs" />
+    <Compile Include="Kitchen\Option.cs" />
+    <Compile Include="Kitchen\Optional.cs" />
+    <Compile Include="Kitchen\OptionsMenu.cs" />
+    <Compile Include="Kitchen\OtherExtensions.cs" />
+    <Compile Include="Kitchen\OutfitSelectorView.cs" />
+    <Compile Include="Kitchen\OverlayLock.cs" />
+    <Compile Include="Kitchen\PackLoader.cs" />
+    <Compile Include="Kitchen\PackSaveAchievements.cs" />
+    <Compile Include="Kitchen\PackSaveCardSets.cs" />
+    <Compile Include="Kitchen\PackSaveCompost.cs" />
+    <Compile Include="Kitchen\PackSaveExpGrants.cs" />
+    <Compile Include="Kitchen\PackSaveHeatGrants.cs" />
+    <Compile Include="Kitchen\PackSaveLevel.cs" />
+    <Compile Include="Kitchen\PackSavePlants.cs" />
+    <Compile Include="Kitchen\PackSaver.cs" />
+    <Compile Include="Kitchen\PackSaveSpeedrun.cs" />
+    <Compile Include="Kitchen\PackSaveUpgrades.cs" />
+    <Compile Include="Kitchen\PackSaveWater.cs" />
+    <Compile Include="Kitchen\PassthroughItemView.cs" />
+    <Compile Include="Kitchen\PauseBlocker.cs" />
+    <Compile Include="Kitchen\PauseBlocksInteractions.cs" />
+    <Compile Include="Kitchen\PausedInteractionGroup.cs" />
+    <Compile Include="Kitchen\PauseMenuAction.cs" />
+    <Compile Include="Kitchen\PerDishPreference.cs" />
+    <Compile Include="Kitchen\PerformCommandRouter.cs" />
+    <Compile Include="Kitchen\PerformLateUpdate.cs" />
+    <Compile Include="Kitchen\PerformSaveRequests.cs" />
+    <Compile Include="Kitchen\PersistentStorageType.cs" />
+    <Compile Include="Kitchen\PersistProgressionEntities.cs" />
+    <Compile Include="Kitchen\PhaseWhenStuck.cs" />
+    <Compile Include="Kitchen\PlantPotView.cs" />
+    <Compile Include="Kitchen\PlantView.cs" />
+    <Compile Include="Kitchen\Player.cs" />
+    <Compile Include="Kitchen\PlayerColourView.cs" />
+    <Compile Include="Kitchen\PlayerCosmeticSubview.cs" />
+    <Compile Include="Kitchen\PlayerCraneMovementComponent.cs" />
+    <Compile Include="Kitchen\PlayerDisconnectView.cs" />
+    <Compile Include="Kitchen\PlayerEffectsComponent.cs" />
+    <Compile Include="Kitchen\PlayerHoldingSubview.cs" />
+    <Compile Include="Kitchen\PlayerIdentificationComponent.cs" />
+    <Compile Include="Kitchen\PlayerInfo.cs" />
+    <Compile Include="Kitchen\PlayerInfoManager.cs" />
+    <Compile Include="Kitchen\PlayerInputData.cs" />
+    <Compile Include="Kitchen\PlayerManager.cs" />
+    <Compile Include="Kitchen\PlayerMovementComponent.cs" />
+    <Compile Include="Kitchen\PlayerOutfit.cs" />
+    <Compile Include="Kitchen\PlayerOutfitComponent.cs" />
+    <Compile Include="Kitchen\PlayerPauseManager.cs" />
+    <Compile Include="Kitchen\PlayerPauseView.cs" />
+    <Compile Include="Kitchen\PlayerPingView.cs" />
+    <Compile Include="Kitchen\PlayerPrefsHelpers.cs" />
+    <Compile Include="Kitchen\PlayerProfile.cs" />
+    <Compile Include="Kitchen\Players.cs" />
+    <Compile Include="Kitchen\PlayerShoeSubview.cs" />
+    <Compile Include="Kitchen\PlayerState.cs" />
+    <Compile Include="Kitchen\PlayerView.cs" />
+    <Compile Include="Kitchen\PlayerWalkingComponent.cs" />
+    <Compile Include="Kitchen\PopupLocation.cs" />
+    <Compile Include="Kitchen\PopupManager.cs" />
+    <Compile Include="Kitchen\PopupPriority.cs" />
+    <Compile Include="Kitchen\PopupUtilities.cs" />
+    <Compile Include="Kitchen\PosedConstraint.cs" />
+    <Compile Include="Kitchen\PositionSplittableView.cs" />
+    <Compile Include="Kitchen\PostCreationBarrier.cs" />
+    <Compile Include="Kitchen\PostInteractionBarrier.cs" />
+    <Compile Include="Kitchen\PostTransferTidy.cs" />
+    <Compile Include="Kitchen\PostTransferTidyInstantSplit.cs" />
+    <Compile Include="Kitchen\PostTransitionGroup.cs" />
+    <Compile Include="Kitchen\PostViewSystemsBarrier.cs" />
+    <Compile Include="Kitchen\Pref.cs" />
+    <Compile Include="Kitchen\PrefabSnapshot.cs" />
+    <Compile Include="Kitchen\Preference.cs" />
+    <Compile Include="Kitchen\Preferences.cs" />
+    <Compile Include="Kitchen\Priority.cs" />
+    <Compile Include="Kitchen\ProfileAccessor.cs" />
+    <Compile Include="Kitchen\ProfileEditorSubmenu.cs" />
+    <Compile Include="Kitchen\ProfileEditorView.cs" />
+    <Compile Include="Kitchen\ProfileFlags.cs" />
+    <Compile Include="Kitchen\ProfileIdentifier.cs" />
+    <Compile Include="Kitchen\ProfileMenuAction.cs" />
+    <Compile Include="Kitchen\ProfileSave.cs" />
+    <Compile Include="Kitchen\ProfileStore.cs" />
+    <Compile Include="Kitchen\ProgressionHelpers.cs" />
+    <Compile Include="Kitchen\PropertyBinding.cs" />
+    <Compile Include="Kitchen\PruneByAutomations.cs" />
+    <Compile Include="Kitchen\PruneByEquippableTool.cs" />
+    <Compile Include="Kitchen\PruneByInteraction.cs" />
+    <Compile Include="Kitchen\PruneByLocks.cs" />
+    <Compile Include="Kitchen\PruneDroppingFilledTrays.cs" />
+    <Compile Include="Kitchen\PruneTakingStorageIfHolder.cs" />
+    <Compile Include="Kitchen\QuaternionExtensions.cs" />
+    <Compile Include="Kitchen\QuaternionInterpolator.cs" />
+    <Compile Include="Kitchen\QueryHelper.cs" />
+    <Compile Include="Kitchen\QueryHelperExtensions.cs" />
+    <Compile Include="Kitchen\QuitConfirmMenu.cs" />
+    <Compile Include="Kitchen\QuitToLobbyPopup.cs" />
+    <Compile Include="Kitchen\RandomExtensions.cs" />
+    <Compile Include="Kitchen\RandomlyOffsetAnimator.cs" />
+    <Compile Include="Kitchen\Reachability.cs" />
+    <Compile Include="Kitchen\RecipeMenu.cs" />
+    <Compile Include="Kitchen\Recolour.cs" />
+    <Compile Include="Kitchen\RemoveDuplicatedPlayers.cs" />
+    <Compile Include="Kitchen\RemovePlayers.cs" />
+    <Compile Include="Kitchen\Request.cs" />
+    <Compile Include="Kitchen\ResolveTransfers.cs" />
+    <Compile Include="Kitchen\ResponseUpdateCommand.cs" />
+    <Compile Include="Kitchen\ResponsiveObjectView.cs" />
+    <Compile Include="Kitchen\ResponsiveViewSystemBase.cs" />
+    <Compile Include="Kitchen\RetainedPlayer.cs" />
+    <Compile Include="Kitchen\RichPresenceGroup.cs" />
+    <Compile Include="Kitchen\RouterManager.cs" />
+    <Compile Include="Kitchen\RubberBandInterpolator.cs" />
+    <Compile Include="Kitchen\SAchievementMarker.cs" />
+    <Compile Include="Kitchen\SAssetDirectory.cs" />
+    <Compile Include="Kitchen\SaveCardSets.cs" />
+    <Compile Include="Kitchen\SaveExpGrants.cs" />
+    <Compile Include="Kitchen\SaveLevel.cs" />
+    <Compile Include="Kitchen\SaveResearch.cs" />
+    <Compile Include="Kitchen\SaveType.cs" />
+    <Compile Include="Kitchen\SaveUpgrades.cs" />
+    <Compile Include="Kitchen\SBestSpeedrun.cs" />
+    <Compile Include="Kitchen\Scale.cs" />
+    <Compile Include="Kitchen\Scatter.cs" />
+    <Compile Include="Kitchen\SceneType.cs" />
+    <Compile Include="Kitchen\SClearScene.cs" />
+    <Compile Include="Kitchen\SCompostLevel.cs" />
+    <Compile Include="Kitchen\SCreateScene.cs" />
+    <Compile Include="Kitchen\ScreenPreference.cs" />
+    <Compile Include="Kitchen\ScreenshotCamera.cs" />
+    <Compile Include="Kitchen\SCurrentScene.cs" />
+    <Compile Include="Kitchen\SeasonalContentToggle.cs" />
+    <Compile Include="Kitchen\Seasons.cs" />
+    <Compile Include="Kitchen\SectionTitle.cs" />
+    <Compile Include="Kitchen\SelectProfileMenu.cs" />
+    <Compile Include="Kitchen\SEndgameStats.cs" />
+    <Compile Include="Kitchen\SequentialComponentItemView.cs" />
+    <Compile Include="Kitchen\SerializableBounds.cs" />
+    <Compile Include="Kitchen\SerializableColor.cs" />
+    <Compile Include="Kitchen\SerializableQuaternion.cs" />
+    <Compile Include="Kitchen\SerializableVector3.cs" />
+    <Compile Include="Kitchen\Session.cs" />
+    <Compile Include="Kitchen\SetMatcher.cs" />
+    <Compile Include="Kitchen\SetPlayerProfile.cs" />
+    <Compile Include="Kitchen\SetShoes.cs" />
+    <Compile Include="Kitchen\SetShoesView.cs" />
+    <Compile Include="Kitchen\SetupUserInputCaptures.cs" />
+    <Compile Include="Kitchen\SGameTime.cs" />
+    <Compile Include="Kitchen\SGameTimePrecise.cs" />
+    <Compile Include="Kitchen\SHeatSelector.cs" />
+    <Compile Include="Kitchen\ShowPriorityPopup.cs" />
+    <Compile Include="Kitchen\SingleplayerMainMenu.cs" />
+    <Compile Include="Kitchen\SIsDebugSpeedrun.cs" />
+    <Compile Include="Kitchen\SiteView.cs" />
+    <Compile Include="Kitchen\SLayout.cs" />
+    <Compile Include="Kitchen\SModdedRun.cs" />
+    <Compile Include="Kitchen\Snapshot.cs" />
+    <Compile Include="Kitchen\SnapshotTexture.cs" />
+    <Compile Include="Kitchen\SnapToCorner.cs" />
+    <Compile Include="Kitchen\SoundEventView.cs" />
+    <Compile Include="Kitchen\SourcelessIndicatorManager.cs" />
+    <Compile Include="Kitchen\SpecialEvents.cs" />
+    <Compile Include="Kitchen\SpeedrunHelpers.cs" />
+    <Compile Include="Kitchen\SpeedrunScore.cs" />
+    <Compile Include="Kitchen\SPerformSceneTransition.cs" />
+    <Compile Include="Kitchen\Spin.cs" />
+    <Compile Include="Kitchen\SpinByWorldPosition.cs" />
+    <Compile Include="Kitchen\SPlayerInfoManager.cs" />
+    <Compile Include="Kitchen\SPlayerLevel.cs" />
+    <Compile Include="Kitchen\SplitRouter.cs" />
+    <Compile Include="Kitchen\SplittableItemView.cs" />
+    <Compile Include="Kitchen\SplitType.cs" />
+    <Compile Include="Kitchen\SPreventSaving.cs" />
+    <Compile Include="Kitchen\SRunHeat.cs" />
+    <Compile Include="Kitchen\SSceneData.cs" />
+    <Compile Include="Kitchen\SSelectedLocation.cs" />
+    <Compile Include="Kitchen\SSpeedrunDuration.cs" />
+    <Compile Include="Kitchen\StartGameMainMenu.cs" />
+    <Compile Include="Kitchen\StartMainMenu.cs" />
+    <Compile Include="Kitchen\StartTimerSystem.cs" />
+    <Compile Include="Kitchen\Statistic.cs" />
+    <Compile Include="Kitchen\Statistics\CountStatistic.cs" />
+    <Compile Include="Kitchen\Statistics\GroupedAverageStatistic.cs" />
+    <Compile Include="Kitchen\Statistics\MovingAverageStatistic.cs" />
+    <Compile Include="Kitchen\StatTracker.cs" />
+    <Compile Include="Kitchen\StatType.cs" />
+    <Compile Include="Kitchen\SteamRichPresenceView.cs" />
+    <Compile Include="Kitchen\StopCollisions.cs" />
+    <Compile Include="Kitchen\StreetDecorator.cs" />
+    <Compile Include="Kitchen\SurrogateManager.cs" />
+    <Compile Include="Kitchen\SwapOutDefaultButtonPrompt.cs" />
+    <Compile Include="Kitchen\SwapOutfit.cs" />
+    <Compile Include="Kitchen\SWaterLevel.cs" />
+    <Compile Include="Kitchen\SWeatherDarkness.cs" />
+    <Compile Include="Kitchen\SWeatherPrecipitation.cs" />
+    <Compile Include="Kitchen\SystemReference.cs" />
+    <Compile Include="Kitchen\SystemReferenceCache.cs" />
+    <Compile Include="Kitchen\TakeFromAreaSource.cs" />
+    <Compile Include="Kitchen\TakeFromComponentSplit.cs" />
+    <Compile Include="Kitchen\TakeFromCopySplit.cs" />
+    <Compile Include="Kitchen\TakeFromExplicitSplit.cs" />
+    <Compile Include="Kitchen\TakeFromHolder.cs" />
+    <Compile Include="Kitchen\TakeFromLooseComponentSplit.cs" />
+    <Compile Include="Kitchen\TakeFromProvider.cs" />
+    <Compile Include="Kitchen\TakeFromSelfSplit.cs" />
+    <Compile Include="Kitchen\TakeFromStorage.cs" />
+    <Compile Include="Kitchen\TakeFromToolStorage.cs" />
+    <Compile Include="Kitchen\TakeFromToolUser.cs" />
+    <Compile Include="Kitchen\TestSnapshot.cs" />
+    <Compile Include="Kitchen\TextEntryMainMenu.cs" />
+    <Compile Include="Kitchen\TextInputView.cs" />
+    <Compile Include="Kitchen\TileManager.cs" />
+    <Compile Include="Kitchen\TimeManagementGroup.cs" />
+    <Compile Include="Kitchen\TimerSystems.cs" />
+    <Compile Include="Kitchen\TrainStationDecorator.cs" />
+    <Compile Include="Kitchen\TransferAcceptSystem.cs" />
+    <Compile Include="Kitchen\TransferFlagExtensions.cs" />
+    <Compile Include="Kitchen\TransferFlags.cs" />
+    <Compile Include="Kitchen\TransferInteractionProposalSystem.cs" />
+    <Compile Include="Kitchen\TransferProposalSystem.cs" />
+    <Compile Include="Kitchen\TransformExtensions.cs" />
+    <Compile Include="Kitchen\TransitionPopupView.cs" />
+    <Compile Include="Kitchen\TransitionStage.cs" />
+    <Compile Include="Kitchen\TransitionUtilities.cs" />
+    <Compile Include="Kitchen\UnlockCardElement.cs" />
+    <Compile Include="Kitchen\UpdatableObjectView.cs" />
+    <Compile Include="Kitchen\UpdateApplianceView.cs" />
+    <Compile Include="Kitchen\UpdateCustomerStatesGroup.cs" />
+    <Compile Include="Kitchen\UpdateForcedStackStorage.cs" />
+    <Compile Include="Kitchen\UpdateInteractions.cs" />
+    <Compile Include="Kitchen\UpdateLifetimes.cs" />
+    <Compile Include="Kitchen\UpdatePlayerView.cs" />
+    <Compile Include="Kitchen\UpdateSelectorProgress.cs" />
+    <Compile Include="Kitchen\UpdateTime.cs" />
+    <Compile Include="Kitchen\UpdateViewPositionData.cs" />
+    <Compile Include="Kitchen\UpdateViewPositions.cs" />
+    <Compile Include="Kitchen\UpgradeHelper.cs" />
+    <Compile Include="Kitchen\UserInputUpdate.cs" />
+    <Compile Include="Kitchen\UserJoinData.cs" />
+    <Compile Include="Kitchen\Utility.cs" />
+    <Compile Include="Kitchen\Vector3Extensions.cs" />
+    <Compile Include="Kitchen\Vector3Interpolator.cs" />
+    <Compile Include="Kitchen\VertexColour.cs" />
+    <Compile Include="Kitchen\VFXManager.cs" />
+    <Compile Include="Kitchen\VFXPool.cs" />
+    <Compile Include="Kitchen\VFXWhenChildNonEmpty.cs" />
+    <Compile Include="Kitchen\ViewBoundsMaintainer.cs" />
+    <Compile Include="Kitchen\ViewHelpers.cs" />
+    <Compile Include="Kitchen\ViewIdentifier.cs" />
+    <Compile Include="Kitchen\ViewMode.cs" />
+    <Compile Include="Kitchen\ViewStateCommunicator.cs" />
+    <Compile Include="Kitchen\ViewSystemBase.cs" />
+    <Compile Include="Kitchen\ViewSystemsGroup.cs" />
+    <Compile Include="Kitchen\ViewType.cs" />
+    <Compile Include="Kitchen\VoteBar.cs" />
+    <Compile Include="Kitchen\Wall.cs" />
+    <Compile Include="Kitchen\WeatherView.cs" />
+    <Compile Include="Kitchen\WitchDecorator.cs" />
+    <Compile Include="Kitchen\WorkshopDecorator.cs" />
+    <Compile Include="Kitchen\WorldBootstrapper.cs" />
+    <Compile Include="Kitchen\WorldExtensions.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SerialisationHelpers.cs" />
+    <Compile Include="Unity\Properties\Generated\Kitchen_CViewDirectory_PropertyBag.cs" />
+    <Compile Include="Unity\Properties\Generated\PropertyBagRegistry.cs" />
+    <Compile Include="Unity\Properties\Generated\UnityEngine_Bounds_PropertyBag.cs" />
+    <Compile Include="__JobReflectionRegistrationOutput__4109924799.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

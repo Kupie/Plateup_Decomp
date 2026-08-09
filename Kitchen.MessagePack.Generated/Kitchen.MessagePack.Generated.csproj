@@ -1,0 +1,399 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{536E7293-EC8B-4E7A-AA33-41103C75BC5A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Kitchen.MessagePack.Generated</RootNamespace>
+    <AssemblyName>Kitchen.MessagePack.Generated</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Controllers">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Controllers.dll</HintPath>
+    </Reference>
+    <Reference Include="Kitchen.Common">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Kitchen.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="MessagePack">
+      <HintPath>..\..\..\PlateUp_Data\Managed\MessagePack.dll</HintPath>
+    </Reference>
+    <Reference Include="MessagePack.Annotations">
+      <HintPath>..\..\..\PlateUp_Data\Managed\MessagePack.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="PlatformSettings">
+      <HintPath>..\..\..\PlateUp_Data\Managed\PlatformSettings.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Entities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Entities.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Kitchen\Formatters\Controllers\ButtonFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Controllers\ButtonStateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Controllers\GameStateRequestFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Controllers\InputStateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Controllers\InputUpdateEventFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Controllers\SerializableVector2Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Controllers\SourceIdentifierFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Huey\Core\Utilities\FileSystemInMemoryFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Huey\Core\Utilities\FileSystemInMemory_VFSEntityFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\DecorationTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\DecorationValuesFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\DisplayedPatienceFactorFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\NewsItemTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\PatienceReasonFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\PlantStrengthFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\PlayerShoeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\PopupTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\SoundEventFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\TutorialMessageFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\KitchenData\WeatherModeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\AchievementDistributionView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\AchievementTrackView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceDecorationView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceDrinkView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceGhostView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceInfoView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceInteractionView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceInteractorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceProcessView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceSpeedModifierView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ApplianceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\AttachmentView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\AutoPartnerView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\BinView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\BlueprintDeskView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\BlueprintStoreView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\BlueprintView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CApplianceInfo_ApplianceInfoModeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CardPedestalView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CardScrapperView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CardSelectorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CardsSubview_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CConveyPushItems_ConveyStateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CCustomerState_StateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CExpChangeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CGenericChoicePopupFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ChairView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CInputDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CLocationChoiceFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CLocationPopupRequestFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CModifiersFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CommandTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CommandUpdateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CompostHeapView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ContractBubbleView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ContractChoiceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ControlCommandFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ConveyItemsView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CostumeChangeIndicator_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CostumeChangeIndicator_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CPersistentItemLocationFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CPersistentItemSlotFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CPlantFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CPopupEndDayDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CPopupFloatFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CPopupRecipeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CPopupSpeedrunCompletedFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CrateInboxView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CrateView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CreateFranchiseTextView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CreateViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CRichPresenceDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CSeedlingFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CUpgradeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CustomerIndicatorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CustomerNameSubview_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\CustomerView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DayDisplayView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DestroyViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DiscountDeskView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DishChoiceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DishIndicatorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DishSelectionIndicator_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DishSelectionIndicator_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DrawPathableGhostView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\DrinkDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EndgamePopupView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EndgamePopupView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EndOfDayPopupView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EndOfDayPopupView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EndPracticeView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EndPracticeView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EntityUpdateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EventIndicatorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\EventTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ExpTrackView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\FixedDishReasonFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\FixedDishView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\FranchiseCardSetBubbleView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\FranchiseCardSetView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\FranchiseKitchenRecipeView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GameInfoTransferView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GenericChoiceDecisionFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GenericChoiceTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GenericChoiceView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GenericChoiceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GenericPopupView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GenericPopupView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GenericPromptIndicatorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GhostChairView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GrantExpView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\GroupSelectorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\HeatIncreaseView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\HeatSelectorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\HeldApplianceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ICommandDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ICommandUpdateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\IllusionWallView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\IManagedPopupDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\INetworkDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\INetworkDataListFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\InfoManagerPeerDetailFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\InfoManagerPlayerDetailFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\InfoManagerResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\InfoManagerResponseUpdateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\InfoManagerViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\InputIndicatorMessageFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\InstantProcessToolView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\IResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ISaveObjectFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemCollectionView_ItemDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemCollectionView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemDrinksView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemHolderView_ItemHolderDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemSourceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemStorageView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemVariableStorageView_ItemDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemVariableStorageView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ItemView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\IViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\KickReasonFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\KickUserDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LayoutChoiceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LayoutDecorMapFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LayoutDecorView_DecorationUpdatesFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\Layouts\Features\FeatureFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\Layouts\FeatureTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\Layouts\LayoutBlueprintFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\Layouts\LayoutPositionFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\Layouts\RoomFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\Layouts\RoomTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\Layouts\SerialisedLayoutBlueprintFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LayoutView_InitialViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LimitedItemSourceLightsView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LimitedItemSourceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LoadLocationView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LoadoutPedestalView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\LossReasonFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\MaintainInViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\MessageTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\Modules\InputPromptAnimationFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\MoneyDisplayView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\MoneyPopupView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\NameplateView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\NameplateView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\NetworkSupport\ConnectionTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\NewsItemView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\NewsUIView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\NewsUIView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\OpenFrontDoorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\OptionalFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\OrientationFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\OutfitSelectorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveAchievements_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveCardSets_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveCardSets_V2Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveCardSets_V4Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveCompost_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveExpGrants_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveHeatGrants_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveLevel_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSavePlants_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveSpeedrun_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveUpgrades_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveUpgrades_V2Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveUpgrades_V3Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PackSaveWater_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ParametersDisplayView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlantPotView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlantView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerColourView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerCosmeticSubview_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerHoldingSubview_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerInfoFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerInputDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerOutfitFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerPingView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerProfileFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerShoeSubview_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\PlayerView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ProfileEditorView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ProfileEditorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ProfileFlagsFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ProfileIdentifierFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ProfileSaveFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ProgressView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\RemoveLayoutDoorsView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\RerollBlueprintView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ResponseUpdateCommandFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\RestartDayPopup_SPopupFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SaveCardSets_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SaveLevel_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SaveResearch_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SaveStateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SaveUpgrades_V1Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SaveUpgrades_V2Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SceneTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SeededRunIndicatorView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SeededRunIndicatorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SeedInfoView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SerializableColorFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SerializableQuaternionFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SerializableVector3Formatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SetShoesView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SettingSelectorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ShopBuilder\ShopStapleTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SiteView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SLoadoutStatus_RequiredActionsFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SoundEventView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SpeedrunBoardView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SpeedrunScoreFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SPlayerLevelFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SplittableItemView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\StarIncreaseView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\StarIncreaseView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\StartDayWarningFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\StartDayWarningView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\StartDayWarningView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\StartGameTextView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\StartPracticePopup_CRequestFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\SteamRichPresenceView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\TableIndicatorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\TeleportItemsView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\TimeDisplayView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\TransitionPopupView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\TransitionPopupView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\TutorialBubbleView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\TwitchOptionsView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UnlockRewardTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UnlockSelectPopupView_ActionsFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UnlockSelectPopupView_ChoiceFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UnlockSelectPopupView_ResponseDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UnlockSelectPopupView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UpdateViewPositionDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UpgradesTrackView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UserInputUpdateFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\UserJoinDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\VariableProviderView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ViewIdentifierFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ViewModeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\ViewTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\WarningLevelFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\WaterTankView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\WeatherView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\WorkshopActivatorView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\WorkshopMachineView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Kitchen\WorkshopOutputView_ViewDataFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Platforms\PlatformTypeFormatter.cs" />
+    <Compile Include="Kitchen\Formatters\Platforms\PlatformUserFormatter.cs" />
+    <Compile Include="Kitchen\Resolvers\GeneratedResolver.cs" />
+    <Compile Include="Kitchen\Resolvers\GeneratedResolverGetFormatterHelper.cs" />
+    <Compile Include="Kitchen\Serialisation\MessagePackInitialisation.cs" />
+    <Compile Include="Kitchen\Surrogates\EntitySurrogate.cs" />
+    <Compile Include="Kitchen\Surrogates\FixedListInt64Surrogate.cs" />
+    <Compile Include="Networking\Formatters\FixedListInt64Formatter.cs" />
+    <Compile Include="Networking\Formatters\FixedString64Formatter.cs" />
+    <Compile Include="Networking\Formatters\PlatformUserFormatter.cs" />
+    <Compile Include="Networking\Resolver\CustomResolver.cs" />
+    <Compile Include="Networking\Resolver\SampleCustomResolverGetFormatterHelper.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kitchen.FranchiseBuilderMode\Kitchen.FranchiseBuilderMode.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc55}</Project>
+      <Name>Kitchen.FranchiseBuilderMode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.FranchiseMode\Kitchen.FranchiseMode.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc56}</Project>
+      <Name>Kitchen.FranchiseMode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.GameData\Kitchen.GameData.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc57}</Project>
+      <Name>Kitchen.GameData</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.Layouts\Kitchen.Layouts.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc58}</Project>
+      <Name>Kitchen.Layouts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.MessagePack\Kitchen.MessagePack.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc59}</Project>
+      <Name>Kitchen.MessagePack</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.Networking\Kitchen.Networking.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc5b}</Project>
+      <Name>Kitchen.Networking</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.Persistence\Kitchen.Persistence.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc5c}</Project>
+      <Name>Kitchen.Persistence</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.PostgameMode\Kitchen.PostgameMode.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc5d}</Project>
+      <Name>Kitchen.PostgameMode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.RestaurantMode\Kitchen.RestaurantMode.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc5f}</Project>
+      <Name>Kitchen.RestaurantMode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.TutorialMode\Kitchen.TutorialMode.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc61}</Project>
+      <Name>Kitchen.TutorialMode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\KitchenMode\KitchenMode.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc62}</Project>
+      <Name>KitchenMode</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

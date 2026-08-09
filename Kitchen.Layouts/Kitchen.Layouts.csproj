@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{536E7293-EC8B-4E7A-AA33-41103C75BC58}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Kitchen</RootNamespace>
+    <AssemblyName>Kitchen.Layouts</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MessagePack.Annotations">
+      <HintPath>..\..\..\PlateUp_Data\Managed\MessagePack.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Serialization">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Sirenix.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Sirenix.Utilities.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="XNode">
+      <HintPath>..\..\..\PlateUp_Data\Managed\XNode.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Layouts\BuildConveyorPath.cs" />
+    <Compile Include="Layouts\Features\Feature.cs" />
+    <Compile Include="Layouts\FeatureType.cs" />
+    <Compile Include="Layouts\FeatureTypeExtensions.cs" />
+    <Compile Include="Layouts\LayoutBlueprint.cs" />
+    <Compile Include="Layouts\LayoutDesign.cs" />
+    <Compile Include="Layouts\LayoutFailureException.cs" />
+    <Compile Include="Layouts\LayoutGraph.cs" />
+    <Compile Include="Layouts\LayoutGraphConnection.cs" />
+    <Compile Include="Layouts\LayoutHelpers.cs" />
+    <Compile Include="Layouts\LayoutPosition.cs" />
+    <Compile Include="Layouts\Modules\AddRoom.cs" />
+    <Compile Include="Layouts\Modules\AppendFeatures.cs" />
+    <Compile Include="Layouts\Modules\CreateDoubleDoors.cs" />
+    <Compile Include="Layouts\Modules\CreateFrontDoor.cs" />
+    <Compile Include="Layouts\Modules\CreateRoomByJoins.cs" />
+    <Compile Include="Layouts\Modules\FeaturesFromTexture.cs" />
+    <Compile Include="Layouts\Modules\FilterAdjacentPair.cs" />
+    <Compile Include="Layouts\Modules\FilterByFreeSpace.cs" />
+    <Compile Include="Layouts\Modules\FilterByRoom.cs" />
+    <Compile Include="Layouts\Modules\FilterOnePerPair.cs" />
+    <Compile Include="Layouts\Modules\FilterOppositePair.cs" />
+    <Compile Include="Layouts\Modules\FilterSelectCount.cs" />
+    <Compile Include="Layouts\Modules\FindAllFeatures.cs" />
+    <Compile Include="Layouts\Modules\FullyConnect.cs" />
+    <Compile Include="Layouts\Modules\InsertRandomRoom.cs" />
+    <Compile Include="Layouts\Modules\LayoutCondition.cs" />
+    <Compile Include="Layouts\Modules\LayoutModule.cs" />
+    <Compile Include="Layouts\Modules\MergeRoomsByType.cs" />
+    <Compile Include="Layouts\Modules\Mirror.cs" />
+    <Compile Include="Layouts\Modules\Module.2.cs" />
+    <Compile Include="Layouts\Modules\Module.cs" />
+    <Compile Include="Layouts\Modules\ModuleException.cs" />
+    <Compile Include="Layouts\Modules\MoveFeatureInDirection.cs" />
+    <Compile Include="Layouts\Modules\NewFromDesign.cs" />
+    <Compile Include="Layouts\Modules\NewFromTexture.cs" />
+    <Compile Include="Layouts\Modules\Output.cs" />
+    <Compile Include="Layouts\Modules\PadWithRoom.cs" />
+    <Compile Include="Layouts\Modules\RandomExpand.cs" />
+    <Compile Include="Layouts\Modules\RecentreLayout.cs" />
+    <Compile Include="Layouts\Modules\ReplaceFeaturesByRoomType.cs" />
+    <Compile Include="Layouts\Modules\RequireAccessible.cs" />
+    <Compile Include="Layouts\Modules\RequireDoorPair.cs" />
+    <Compile Include="Layouts\Modules\RequireFeatureCountEven.cs" />
+    <Compile Include="Layouts\Modules\RequireFeatures.cs" />
+    <Compile Include="Layouts\Modules\RequireNoOverlaps.cs" />
+    <Compile Include="Layouts\Modules\RoomGrid.cs" />
+    <Compile Include="Layouts\Modules\SetLine.cs" />
+    <Compile Include="Layouts\Modules\SetRoom.cs" />
+    <Compile Include="Layouts\Modules\SplitLine.cs" />
+    <Compile Include="Layouts\Modules\SplitRooms.cs" />
+    <Compile Include="Layouts\Modules\SwapRoomType.cs" />
+    <Compile Include="Layouts\Modules\SwitchFeatures.cs" />
+    <Compile Include="Layouts\Room.cs" />
+    <Compile Include="Layouts\RoomType.cs" />
+    <Compile Include="Layouts\SerialisedLayoutBlueprint.cs" />
+    <Compile Include="Orientation.cs" />
+    <Compile Include="OrientationHelpers.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kitchen.MessagePack\Kitchen.MessagePack.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc59}</Project>
+      <Name>Kitchen.MessagePack</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

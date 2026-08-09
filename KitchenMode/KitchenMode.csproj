@@ -1,0 +1,778 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{536E7293-EC8B-4E7A-AA33-41103C75BC62}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Kitchen</RootNamespace>
+    <AssemblyName>KitchenMode</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Controllers">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Controllers.dll</HintPath>
+    </Reference>
+    <Reference Include="Kitchen.Common">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Kitchen.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="MessagePack.Annotations">
+      <HintPath>..\..\..\PlateUp_Data\Managed\MessagePack.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Microsoft.CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="PlatformSettings">
+      <HintPath>..\..\..\PlateUp_Data\Managed\PlatformSettings.dll</HintPath>
+    </Reference>
+    <Reference Include="ShapesRuntime">
+      <HintPath>..\..\..\PlateUp_Data\Managed\ShapesRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Sirenix.Utilities.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Burst.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Entities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Entities.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Jobs">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Jobs.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.AIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.VFXModule.dll</HintPath>
+    </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>..\..\..\PlateUp_Data\Managed\websocket-sharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="$BurstDirectCallInitializer.cs" />
+    <Compile Include="--A{00000002}.cs" />
+    <Compile Include="AcceptIntoBin.cs" />
+    <Compile Include="AcceptIntoExtraSatisfaction.cs" />
+    <Compile Include="AcceptIntoOrderSatisfaction.cs" />
+    <Compile Include="AcceptIntoPiecemealSatisfaction.cs" />
+    <Compile Include="AchievementAntisocial.cs" />
+    <Compile Include="AchievementCharcoalFactory.cs" />
+    <Compile Include="AchievementChefSchool.cs" />
+    <Compile Include="AchievementCircleLine.cs" />
+    <Compile Include="AchievementFireBrigade.cs" />
+    <Compile Include="AchievementFireRecovery.cs" />
+    <Compile Include="AchievementFlawlessTiming.cs" />
+    <Compile Include="AchievementLearningByDoing.cs" />
+    <Compile Include="AchievementNewChefPlus.cs" />
+    <Compile Include="AchievementOhNo.cs" />
+    <Compile Include="AchievementPleaseWait.cs" />
+    <Compile Include="AchievementRequiresEndDay.cs" />
+    <Compile Include="AchievementSafetyLast.cs" />
+    <Compile Include="AchievementWhatAState.cs" />
+    <Compile Include="AchievementWorkHard.cs" />
+    <Compile Include="AchievementWorkSmart.cs" />
+    <Compile Include="ActivateAlwaysEffects.cs" />
+    <Compile Include="ActivateWhileBeingUsed.cs" />
+    <Compile Include="AddCompostToSeed.cs" />
+    <Compile Include="AddDirtItems.cs" />
+    <Compile Include="ApplianceComponentHelpers.cs" />
+    <Compile Include="ApplianceDecorationView.cs" />
+    <Compile Include="ApplianceDrinkView.cs" />
+    <Compile Include="ApplianceGhostView.cs" />
+    <Compile Include="ApplianceHelpers.cs" />
+    <Compile Include="ApplianceInfoView.cs" />
+    <Compile Include="ApplianceInteractorView.cs" />
+    <Compile Include="ApplianceProcessView.cs" />
+    <Compile Include="ApplianceSpeedModifierView.cs" />
+    <Compile Include="ApplyCabinetModifiers.cs" />
+    <Compile Include="ApplyDecorationInteraction.cs" />
+    <Compile Include="ApplyDecorationModifiers.cs" />
+    <Compile Include="ApplyGlobalProcesses.cs" />
+    <Compile Include="ApplyInitialDecor.cs" />
+    <Compile Include="ApplyItemProcesses.cs" />
+    <Compile Include="ApplyProcessAfterDuration.cs" />
+    <Compile Include="ApplyTableModifiers.cs" />
+    <Compile Include="Archetypes.cs" />
+    <Compile Include="AssembleTableSets.cs" />
+    <Compile Include="AssignCustomerLocations.cs" />
+    <Compile Include="AssignDrinksDispenserComponents.cs" />
+    <Compile Include="AssignmentSystem.cs" />
+    <Compile Include="AssignMenuRequests.cs" />
+    <Compile Include="AttachApplianceProperties.cs" />
+    <Compile Include="AttachKitchenApplianceProperties.cs" />
+    <Compile Include="AttachKitchenItemProperties.cs" />
+    <Compile Include="AttachmentView.cs" />
+    <Compile Include="AutoMop.cs" />
+    <Compile Include="AutoPartnerView.cs" />
+    <Compile Include="BinView.cs" />
+    <Compile Include="BlueprintDeskView.cs" />
+    <Compile Include="BlueprintStoreView.cs" />
+    <Compile Include="BlueprintView.cs" />
+    <Compile Include="BreakOnBadDuration.cs" />
+    <Compile Include="BreakOnFailure.cs" />
+    <Compile Include="BuildNavigation.cs" />
+    <Compile Include="CAccelerateTimeAfterDuration.cs" />
+    <Compile Include="CAcceptedIntoBinEvent.cs" />
+    <Compile Include="CAchievementNewChefPlusEvent.cs" />
+    <Compile Include="CAddUnlockPack.cs" />
+    <Compile Include="CAffectedBy.cs" />
+    <Compile Include="CAllowMobilePathing.cs" />
+    <Compile Include="CAnyFoodProvider.cs" />
+    <Compile Include="CApplianceBin.cs" />
+    <Compile Include="CApplianceChair.cs" />
+    <Compile Include="CApplianceDeskIterate.cs" />
+    <Compile Include="CApplianceDrinkDispenser.cs" />
+    <Compile Include="CApplianceDumbWaiter.cs" />
+    <Compile Include="CApplianceExternalBin.cs" />
+    <Compile Include="CApplianceGhost.cs" />
+    <Compile Include="CApplianceGhostChair.cs" />
+    <Compile Include="CApplianceGrabPoint.cs" />
+    <Compile Include="CApplianceHostStand.cs" />
+    <Compile Include="CApplianceIllusionWall.cs" />
+    <Compile Include="CApplianceInfo.cs" />
+    <Compile Include="CApplianceIngredientSlot.cs" />
+    <Compile Include="CApplianceOrderMachine.cs" />
+    <Compile Include="CApplianceRequiresPathable.cs" />
+    <Compile Include="CApplianceSpeedModifier.cs" />
+    <Compile Include="CApplianceSpeedModifierRandomiser.cs" />
+    <Compile Include="CApplianceTable.cs" />
+    <Compile Include="CAppliesEffect.cs" />
+    <Compile Include="CAppliesStatus.cs" />
+    <Compile Include="CApplyInitialDecor.cs" />
+    <Compile Include="CApplyProcessAfterDuration.cs" />
+    <Compile Include="Cards\ManageCardActions.cs" />
+    <Compile Include="CAssignedMenu.cs" />
+    <Compile Include="CAssignedStand.cs" />
+    <Compile Include="CAssignedTable.cs" />
+    <Compile Include="CatchFireAfterProcess.cs" />
+    <Compile Include="CatchFireDuringProcess.cs" />
+    <Compile Include="CAtTable.cs" />
+    <Compile Include="CAttachedEffect.cs" />
+    <Compile Include="CAttachments.cs" />
+    <Compile Include="CAutoPartner.cs" />
+    <Compile Include="CAvailableAssignment.cs" />
+    <Compile Include="CAvailableIngredient.cs" />
+    <Compile Include="CBelongsToGroup.cs" />
+    <Compile Include="CBlockedIngredient.cs" />
+    <Compile Include="CBlueprintRebuyableChance.cs" />
+    <Compile Include="CBlueprintRefreshChance.cs" />
+    <Compile Include="CBlueprintStore.cs" />
+    <Compile Include="CBlueprintStoreOriginalIsCopy.cs" />
+    <Compile Include="CBreakIfBadDuration.cs" />
+    <Compile Include="CBreakOnFailure.cs" />
+    <Compile Include="CBrokenEntity.cs" />
+    <Compile Include="CCabinetModifier.cs" />
+    <Compile Include="CCardSetBubble.cs" />
+    <Compile Include="CCatchFireDuringProcess.cs" />
+    <Compile Include="CCatchFireOnFailure.cs" />
+    <Compile Include="CCatchFireOnProcessComplete.cs" />
+    <Compile Include="CCausesSpills.cs" />
+    <Compile Include="CChangeProviderAfterDuration.cs" />
+    <Compile Include="CChangeProviderWhenEmpty.cs" />
+    <Compile Include="CChristmasShedPlaceholder.cs" />
+    <Compile Include="CCleanAppliance.cs" />
+    <Compile Include="CCompletedProcess.cs" />
+    <Compile Include="CContractBubble.cs" />
+    <Compile Include="CConveyCooldown.cs" />
+    <Compile Include="CConveyPushItems.cs" />
+    <Compile Include="CConveyPushRotatable.cs" />
+    <Compile Include="CConveyTeleport.cs" />
+    <Compile Include="CCostumeChangeInfo.cs" />
+    <Compile Include="CCountsAsBlueprintImprover.cs" />
+    <Compile Include="CCreatesTemporaryAppliances.cs" />
+    <Compile Include="CCreateStorageToolAfterDuration.cs" />
+    <Compile Include="CCustomer.cs" />
+    <Compile Include="CCustomerGroup.cs" />
+    <Compile Include="CCustomerHasLeftoversBag.cs" />
+    <Compile Include="CCustomerIndicator.cs" />
+    <Compile Include="CCustomerLeaving.cs" />
+    <Compile Include="CCustomerSettings.cs" />
+    <Compile Include="CCustomerSpawnDefinition.cs" />
+    <Compile Include="CCustomerSpawnModifier.cs" />
+    <Compile Include="CCustomerState.cs" />
+    <Compile Include="CCustomerTablePlacement.cs" />
+    <Compile Include="CCustomerType.cs" />
+    <Compile Include="CDayDisplay.cs" />
+    <Compile Include="CDecorationIndicator.cs" />
+    <Compile Include="CDecorationScore.cs" />
+    <Compile Include="CDeskRequiresEnchantment.cs" />
+    <Compile Include="CDeskTarget.cs" />
+    <Compile Include="CDestroyAfterDuration.cs" />
+    <Compile Include="CDestroyAfterTableUsed.cs" />
+    <Compile Include="CDestroyEffectOvernight.cs" />
+    <Compile Include="CDestroyHolderAfterDuration.cs" />
+    <Compile Include="CDirtItem.cs" />
+    <Compile Include="CDisabledMenuItem.cs" />
+    <Compile Include="CDishChoice.cs" />
+    <Compile Include="CDishInfo.cs" />
+    <Compile Include="CDishSelectionInfo.cs" />
+    <Compile Include="CDishSourceCabinet.cs" />
+    <Compile Include="CDisplayDuration.cs" />
+    <Compile Include="CDisplayedItem.cs" />
+    <Compile Include="CDrink.cs" />
+    <Compile Include="CDrinkProvider.cs" />
+    <Compile Include="CDurationInteractionProxy.cs" />
+    <Compile Include="CDurationRequirement.cs" />
+    <Compile Include="CDurationRequiresDeskTarget.cs" />
+    <Compile Include="CDurationRequiresHeldItem.cs" />
+    <Compile Include="CDurationRequiresProvider.cs" />
+    <Compile Include="CDynamicMenuItem.cs" />
+    <Compile Include="CDynamicMenuProvider.cs" />
+    <Compile Include="CEatingTimeFactor.cs" />
+    <Compile Include="CEffectAlways.cs" />
+    <Compile Include="CEffectAtNight.cs" />
+    <Compile Include="CEffectRangeDirectional.cs" />
+    <Compile Include="CEffectRangeRoom.cs" />
+    <Compile Include="CEffectRangeSelf.cs" />
+    <Compile Include="CEffectRangeTableSet.cs" />
+    <Compile Include="CEffectRangeTiles.cs" />
+    <Compile Include="CEffectWhileBeingUsed.cs" />
+    <Compile Include="CEmptyAhead.cs" />
+    <Compile Include="CEmptyBinAfterDuration.cs" />
+    <Compile Include="CEnchantBlueprintAfterDuration.cs" />
+    <Compile Include="CEventDependsOnGroup.cs" />
+    <Compile Include="CEventIndicator.cs" />
+    <Compile Include="CEventIndicatorRequest.cs" />
+    <Compile Include="CExtraScheduledCustomer.cs" />
+    <Compile Include="CFire.cs" />
+    <Compile Include="CFireImmune.cs" />
+    <Compile Include="CFlawlessTimingEvent.cs" />
+    <Compile Include="CFlowerProvider.cs" />
+    <Compile Include="CFranchiseCreatedPopup.cs" />
+    <Compile Include="CGardenSpawn.cs" />
+    <Compile Include="CGhostChairTableCandidates.cs" />
+    <Compile Include="CGoingToBuffet.cs" />
+    <Compile Include="CGrantMoneyAfterDuration.cs" />
+    <Compile Include="CGrantsExtraBlueprint.cs" />
+    <Compile Include="CGrantsShopDiscount.cs" />
+    <Compile Include="CGroupArrive.cs" />
+    <Compile Include="CGroupAtWaitingTable.cs" />
+    <Compile Include="CGroupAwaitingExtra.cs" />
+    <Compile Include="CGroupAwaitingOrder.cs" />
+    <Compile Include="CGroupChoosingOrder.cs" />
+    <Compile Include="CGroupCompleteEvent.cs" />
+    <Compile Include="CGroupEating.cs" />
+    <Compile Include="CGroupForceChangedMind.cs" />
+    <Compile Include="CGroupGoingToTable.cs" />
+    <Compile Include="CGroupHasChangedMind.cs" />
+    <Compile Include="CGroupHasRepeatedOrder.cs" />
+    <Compile Include="CGroupLeaving.cs" />
+    <Compile Include="CGroupMealPhase.cs" />
+    <Compile Include="CGroupMember.cs" />
+    <Compile Include="CGroupPhaseFood.cs" />
+    <Compile Include="CGroupPhaseOrder.cs" />
+    <Compile Include="CGroupPhaseQueue.cs" />
+    <Compile Include="CGroupPromptedForOrder.cs" />
+    <Compile Include="CGroupQueue.cs" />
+    <Compile Include="CGroupReadyToOrder.cs" />
+    <Compile Include="CGroupReward.cs" />
+    <Compile Include="CGroupSendToTable.cs" />
+    <Compile Include="CGroupServedEvent.cs" />
+    <Compile Include="CGroupStartLeaving.cs" />
+    <Compile Include="CGroupStateChanged.cs" />
+    <Compile Include="CGroupSuspendedEatingTime.cs" />
+    <Compile Include="CGroupTriggerChangedMind.cs" />
+    <Compile Include="CGroupWait.cs" />
+    <Compile Include="CGroupWaitingForTable.cs" />
+    <Compile Include="ChairView.cs" />
+    <Compile Include="CHalloweenOrder.cs" />
+    <Compile Include="ChangeProviderAfterDuration.cs" />
+    <Compile Include="ChangeProviderWhenEmpty.cs" />
+    <Compile Include="CHasApplianceGhost.cs" />
+    <Compile Include="CHasApplianceInfo.cs" />
+    <Compile Include="CHasAssociatedBubble.cs" />
+    <Compile Include="CHasBrokenSubEntity.cs" />
+    <Compile Include="CHasCustomerIndicator.cs" />
+    <Compile Include="CHasExtraCollectionIndicator.cs" />
+    <Compile Include="CHasFireSubEntity.cs" />
+    <Compile Include="CHasItemCollectionIndicator.cs" />
+    <Compile Include="CHasProgressIndicator.cs" />
+    <Compile Include="CHasTableSetIndicator.cs" />
+    <Compile Include="CHideHeldProgressIndicator.cs" />
+    <Compile Include="CHideProgressIndicator.cs" />
+    <Compile Include="CHighlyFlammable.cs" />
+    <Compile Include="CHostStandQueueLocation.cs" />
+    <Compile Include="CImmovable.cs" />
+    <Compile Include="CInstantlyCompleteDuration.cs" />
+    <Compile Include="CInterfaceOf.cs" />
+    <Compile Include="CIsFromCabinet.cs" />
+    <Compile Include="CItemLayoutMap.cs" />
+    <Compile Include="CleanAcceptances.cs" />
+    <Compile Include="CleanAttachmentBuffer.cs" />
+    <Compile Include="CleanBroken.cs" />
+    <Compile Include="CleanDecorationEvents.cs" />
+    <Compile Include="CleanFires.cs" />
+    <Compile Include="CleanOrphanedEffects.cs" />
+    <Compile Include="CleanOrphanedMenus.cs" />
+    <Compile Include="CleanUpHolders.cs" />
+    <Compile Include="ClearAssignments.cs" />
+    <Compile Include="ClearOccupations.cs" />
+    <Compile Include="ClearProcessComplete.cs" />
+    <Compile Include="ClearStatusChangeMarker.cs" />
+    <Compile Include="ClearTableUpdate.cs" />
+    <Compile Include="ClearTemporaryApplianceInfo.cs" />
+    <Compile Include="ClearUncommittedUpdatesAtNight.cs" />
+    <Compile Include="CLockDuration.cs" />
+    <Compile Include="CLockedWhileDuration.cs" />
+    <Compile Include="CLoseLifeEvent.cs" />
+    <Compile Include="CManualOrder.cs" />
+    <Compile Include="CMenu.cs" />
+    <Compile Include="CMenuItem.cs" />
+    <Compile Include="CMenuItemDessert.cs" />
+    <Compile Include="CMenuItemMain.cs" />
+    <Compile Include="CMenuItemSide.cs" />
+    <Compile Include="CMenuItemStarter.cs" />
+    <Compile Include="CMess.cs" />
+    <Compile Include="CMessDetails.cs" />
+    <Compile Include="CMessRequest.cs" />
+    <Compile Include="CMobileAppliance.cs" />
+    <Compile Include="CMobileApplianceResetPoint.cs" />
+    <Compile Include="CModifyBlueprintStoreAfterDuration.cs" />
+    <Compile Include="CMoneyGrant.cs" />
+    <Compile Include="CMoneyPopup.cs" />
+    <Compile Include="CMoneyTrackEvent.cs" />
+    <Compile Include="CMoneyTrackRecord.cs" />
+    <Compile Include="CMoveToLocation.cs" />
+    <Compile Include="CNeedsNewIngredient.cs" />
+    <Compile Include="CNoAttachedBonuses.cs" />
+    <Compile Include="CNoBadProcesses.cs" />
+    <Compile Include="CNoTableConsumables.cs" />
+    <Compile Include="CObfuscateProgressIndicator.cs" />
+    <Compile Include="COccupiedByGroup.cs" />
+    <Compile Include="COfferRestartDay.cs" />
+    <Compile Include="CommitCompletedGroups.cs" />
+    <Compile Include="CompostHeapView.cs" />
+    <Compile Include="ConfigureGrabbers.cs" />
+    <Compile Include="Conversions\ConvertStatus.cs" />
+    <Compile Include="ConveyItemsView.cs" />
+    <Compile Include="COrderAcceptance.cs" />
+    <Compile Include="COrderEncourager.cs" />
+    <Compile Include="COriginalOrderBeforePiecemeal.cs" />
+    <Compile Include="CostumeChangeIndicator.cs" />
+    <Compile Include="CountChairs.cs" />
+    <Compile Include="COutsideOnly.cs" />
+    <Compile Include="CPartialOrderAcceptance.cs" />
+    <Compile Include="CPartnerInteractionProxy.cs" />
+    <Compile Include="CPartOfTableSet.cs" />
+    <Compile Include="CPathable.cs" />
+    <Compile Include="CPatience.cs" />
+    <Compile Include="CPlantInfo.cs" />
+    <Compile Include="CPollRequested.cs" />
+    <Compile Include="CPossibleExtra.cs" />
+    <Compile Include="CPreservesContentsOvernight.cs" />
+    <Compile Include="CPreserveTableConsumables.cs" />
+    <Compile Include="CPreventGameOver.cs" />
+    <Compile Include="CPreventGameOverConsumed.cs" />
+    <Compile Include="CPreventGardenDespawn.cs" />
+    <Compile Include="CProgressIndicator.cs" />
+    <Compile Include="CProposalForMember.cs" />
+    <Compile Include="CProvidesBuffet.cs" />
+    <Compile Include="CProvidesPrepTime.cs" />
+    <Compile Include="CPurchaseAfterDuration.cs" />
+    <Compile Include="CQueue.cs" />
+    <Compile Include="CQueueModifier.cs" />
+    <Compile Include="CQueuePosition.cs" />
+    <Compile Include="CreateAttachedEffects.cs" />
+    <Compile Include="CreateBrokenSubEntity.cs" />
+    <Compile Include="CreateFireSubEntity.cs" />
+    <Compile Include="CreateNewMesses.cs" />
+    <Compile Include="CreateNewSpills.cs" />
+    <Compile Include="CreateStorageToolAfterDuration.cs" />
+    <Compile Include="CRemovesShopBlueprint.cs" />
+    <Compile Include="CRenameRestaurant.cs" />
+    <Compile Include="CReportUsedCardAction.cs" />
+    <Compile Include="CRequestWaitingForItem.cs" />
+    <Compile Include="CRequiresActivation.cs" />
+    <Compile Include="CRequiresHeldActivation.cs" />
+    <Compile Include="CRequireStartDayWarningRecalculation.cs" />
+    <Compile Include="CRerollShopAfterDuration.cs" />
+    <Compile Include="CRestartDayEvent.cs" />
+    <Compile Include="CRestrictProgressVisibility.cs" />
+    <Compile Include="CScheduledCustomer.cs" />
+    <Compile Include="CSetEnabledAfterDuration.cs" />
+    <Compile Include="CShopEntity.cs" />
+    <Compile Include="CSnapToTile.cs" />
+    <Compile Include="CSpawnMobileAppliance.cs" />
+    <Compile Include="CStackableMess.cs" />
+    <Compile Include="CStarIncreasePopup.cs" />
+    <Compile Include="CTableAffectedBy.cs" />
+    <Compile Include="CTableModifier.cs" />
+    <Compile Include="CTablePlace.cs" />
+    <Compile Include="CTablePrioritiseCorrectGroups.cs" />
+    <Compile Include="CTableReadyForCustomers.cs" />
+    <Compile Include="CTableSet.cs" />
+    <Compile Include="CTableSetGrabPoints.cs" />
+    <Compile Include="CTableSetIndicator.cs" />
+    <Compile Include="CTableSetModifier.cs" />
+    <Compile Include="CTableSetParts.cs" />
+    <Compile Include="CTableSpawnDirt.cs" />
+    <Compile Include="CTakesDuration.cs" />
+    <Compile Include="CTemporaryApplianceInfo.cs" />
+    <Compile Include="CTimeDisplay.cs" />
+    <Compile Include="CTracked.cs" />
+    <Compile Include="CTwitchOrderOption.cs" />
+    <Compile Include="CUnconfirmedBuffet.cs" />
+    <Compile Include="CUnlockRewardBoost.cs" />
+    <Compile Include="CUnlockSelectAction.cs" />
+    <Compile Include="CUnlockSelectPopup.cs" />
+    <Compile Include="CUnlockSelectPopupOption.cs" />
+    <Compile Include="CUnlockSelectPopupResult.cs" />
+    <Compile Include="CUnlockSelectPopupType.cs" />
+    <Compile Include="CUpdateGroupInstruction.cs" />
+    <Compile Include="CustomerAssignmentGroup.cs" />
+    <Compile Include="CustomerIndicatorView.cs" />
+    <Compile Include="CustomersAtWaitingTables.cs" />
+    <Compile Include="CustomersInQueue.cs" />
+    <Compile Include="CustomersOnFireLosePatience.cs" />
+    <Compile Include="CustomersWithMenu.cs" />
+    <Compile Include="CustomerView.cs" />
+    <Compile Include="CVariableProvider.cs" />
+    <Compile Include="CWaitingForItem.cs" />
+    <Compile Include="CWaitingGroup.cs" />
+    <Compile Include="CWantsDrink.cs" />
+    <Compile Include="CZoneTrigger.cs" />
+    <Compile Include="DayDisplayView.cs" />
+    <Compile Include="DeskIterateBlueprint.cs" />
+    <Compile Include="DeskIterateDiscount.cs" />
+    <Compile Include="DeskPickTarget.cs" />
+    <Compile Include="DestroyAfterDuration.cs" />
+    <Compile Include="DestroyDoubleOccupations.cs" />
+    <Compile Include="DestroyEmptyProviders.cs" />
+    <Compile Include="DestroyHolderAfterDuration.cs" />
+    <Compile Include="DestroyOrphanedRequestItems.cs" />
+    <Compile Include="DetectFlawlessTimingAchievement.cs" />
+    <Compile Include="DetectPlayerPlacedItems.cs" />
+    <Compile Include="DetermineApplianceApplyingProcess.cs" />
+    <Compile Include="DetermineApplianceUsability.cs" />
+    <Compile Include="DetermineAtNightEffects.cs" />
+    <Compile Include="DetermineCustomerSpeed.cs" />
+    <Compile Include="DetermineDecorationLevels.cs" />
+    <Compile Include="DetermineDeskUpdates.cs" />
+    <Compile Include="DetermineDirectional.cs" />
+    <Compile Include="DetermineGlobal.cs" />
+    <Compile Include="DeterminePrepTime.cs" />
+    <Compile Include="DetermineRoom.cs" />
+    <Compile Include="DetermineSelf.cs" />
+    <Compile Include="DetermineTiles.cs" />
+    <Compile Include="DirtyPlayerShoesInMess.cs" />
+    <Compile Include="DisableDurationLock.cs" />
+    <Compile Include="DisableHeldEffects.cs" />
+    <Compile Include="DiscountDeskView.cs" />
+    <Compile Include="DishIndicatorView.cs" />
+    <Compile Include="DishSelectionIndicator.cs" />
+    <Compile Include="DrawPathableGhostView.cs" />
+    <Compile Include="DrinkData.cs" />
+    <Compile Include="DrinkType.cs" />
+    <Compile Include="DurationRequiresDeskTarget.cs" />
+    <Compile Include="EffectHelpers.cs" />
+    <Compile Include="EmptyBinAfterDuration.cs" />
+    <Compile Include="EnforceBounds.cs" />
+    <Compile Include="EnsureWater.cs" />
+    <Compile Include="EventIndicatorView.cs" />
+    <Compile Include="EventType.cs" />
+    <Compile Include="FillAtInterval.cs" />
+    <Compile Include="FindGrabPoints.cs" />
+    <Compile Include="FindHostStandQueuePoints.cs" />
+    <Compile Include="FindPartners.cs" />
+    <Compile Include="FindTablePlaces.cs" />
+    <Compile Include="FinishCarriedProcesses.cs" />
+    <Compile Include="FixedDishReason.cs" />
+    <Compile Include="ForcedLocations.cs" />
+    <Compile Include="FranchiseZone.cs" />
+    <Compile Include="GameEffectSystemBase.cs" />
+    <Compile Include="GameSystemBase.cs" />
+    <Compile Include="GameViewSystemBase.cs" />
+    <Compile Include="GhostChairView.cs" />
+    <Compile Include="GrabItems.cs" />
+    <Compile Include="GrantMoneyForSatisfactions.cs" />
+    <Compile Include="GroupComparer.cs" />
+    <Compile Include="GroupDeriveStatuses.cs" />
+    <Compile Include="GroupHandleArrive.cs" />
+    <Compile Include="GroupHandleAwaitingExtra.cs" />
+    <Compile Include="GroupHandleAwaitingOrder.cs" />
+    <Compile Include="GroupHandleChoosingOrder.cs" />
+    <Compile Include="GroupHandleEating.cs" />
+    <Compile Include="GroupHandleGoingToTable.cs" />
+    <Compile Include="GroupHandleReadyToOrder.cs" />
+    <Compile Include="GroupHandleStartLeaving.cs" />
+    <Compile Include="GroupOrderIndicator.cs" />
+    <Compile Include="GroupPromptForOrder.cs" />
+    <Compile Include="GroupReceiveBonus.cs" />
+    <Compile Include="GroupReceiveDrink.cs" />
+    <Compile Include="GroupState.cs" />
+    <Compile Include="GroupUsePatienceReset.cs" />
+    <Compile Include="HandleBuffetUsers.cs" />
+    <Compile Include="HandleDeliveryPatience.cs" />
+    <Compile Include="HandleDumbWaiters.cs" />
+    <Compile Include="HandleInstantDurationCompletion.cs" />
+    <Compile Include="HandleInvalidBuffetUsers.cs" />
+    <Compile Include="HeldApplianceView.cs" />
+    <Compile Include="HighlightInteraction.cs" />
+    <Compile Include="IAchievementSatisfied.cs" />
+    <Compile Include="IAssignmentSystem.cs" />
+    <Compile Include="IGroupStatus.cs" />
+    <Compile Include="IllusionWallView.cs" />
+    <Compile Include="InstantProcessToolCompleteDuration.cs" />
+    <Compile Include="InstantProcessToolCompleteProcess.cs" />
+    <Compile Include="InstantProcessToolCompleteProxyDuration.cs" />
+    <Compile Include="InstantProcessToolCompleteSplit.cs" />
+    <Compile Include="InstantProcessToolCooldown.cs" />
+    <Compile Include="InstantProcessToolTidyInstantSplit.cs" />
+    <Compile Include="InstantProcessToolView.cs" />
+    <Compile Include="InteractRotatePush.cs" />
+    <Compile Include="ItemCollectionView.cs" />
+    <Compile Include="ItemDrinksView.cs" />
+    <Compile Include="ItemSourceView.cs" />
+    <Compile Include="IWaitingGroupSystem.cs" />
+    <Compile Include="KeepOutsideEntitiesInView.cs" />
+    <Compile Include="LetterView.cs" />
+    <Compile Include="LimitedItemSourceLightsView.cs" />
+    <Compile Include="LimitedItemSourceView.cs" />
+    <Compile Include="LocationComparer.cs" />
+    <Compile Include="LockDeskIterators.cs" />
+    <Compile Include="LockDurationByHeldItem.cs" />
+    <Compile Include="LockDurationByProvidedItem.cs" />
+    <Compile Include="LockDurationForSeeds.cs" />
+    <Compile Include="LockPlantDurationWithoutPlant.cs" />
+    <Compile Include="LossReason.cs" />
+    <Compile Include="ManageApplianceIndicators.cs" />
+    <Compile Include="ManageCostumeIndicators.cs" />
+    <Compile Include="ManageCustomerIndicators.cs" />
+    <Compile Include="ManageCustomerSingletons.cs" />
+    <Compile Include="ManageDecorationIndicators.cs" />
+    <Compile Include="ManageDishIndicators.cs" />
+    <Compile Include="ManageDishSelectionIndicators.cs" />
+    <Compile Include="ManageDurationProgressIndicators.cs" />
+    <Compile Include="ManageEventIndicators.cs" />
+    <Compile Include="ManageItemProgressIndicators.cs" />
+    <Compile Include="ManageLayoutIndicators.cs" />
+    <Compile Include="ManageParameters.cs" />
+    <Compile Include="ManageQueue.cs" />
+    <Compile Include="ManageQueueIndicator.cs" />
+    <Compile Include="ManageTableIndicators.cs" />
+    <Compile Include="ManageTime.cs" />
+    <Compile Include="MarkBuffetUsersAsUnconfirmed.cs" />
+    <Compile Include="MembersUpdateState.cs" />
+    <Compile Include="MoneyTracker.cs" />
+    <Compile Include="Mop.cs" />
+    <Compile Include="MoveCustomersToAssignedLocation.cs" />
+    <Compile Include="MoveHoldersIntoProviders.cs" />
+    <Compile Include="MoveMobileAppliances.cs" />
+    <Compile Include="MoveProvidersIntoHolders.cs" />
+    <Compile Include="NameplateView.cs" />
+    <Compile Include="OpenFrontDoorView.cs" />
+    <Compile Include="OpenHostStands.cs" />
+    <Compile Include="OpenTables.cs" />
+    <Compile Include="OrderingHelpers.cs" />
+    <Compile Include="PartnerType.cs" />
+    <Compile Include="PassivelyEmptyBins.cs" />
+    <Compile Include="PerformDirectProviderInsertion.cs" />
+    <Compile Include="PickUpAndDropAppliance.cs" />
+    <Compile Include="PickUpAppliance.cs" />
+    <Compile Include="PlayerSpecificUIIndicator.cs" />
+    <Compile Include="PlayerSpreadsMess.cs" />
+    <Compile Include="PostResolveSatisfactionsGroup.cs" />
+    <Compile Include="PostResolveSatisfactionSystem.cs" />
+    <Compile Include="ProgressView.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PruneBuffetsByDistance.cs" />
+    <Compile Include="PruneOnlyOrderSatisfaction.cs" />
+    <Compile Include="PruneSeed.cs" />
+    <Compile Include="PseudoInteractProcess.cs" />
+    <Compile Include="PseudoRenameNameplate.cs" />
+    <Compile Include="PushItems.cs" />
+    <Compile Include="RandomiseSpeedModifiers.cs" />
+    <Compile Include="ReachDayAchievement.cs" />
+    <Compile Include="RemoveCompletedMenuRequests.cs" />
+    <Compile Include="RemoveLayoutDoorsView.cs" />
+    <Compile Include="RemoveSplitAsSelf.cs" />
+    <Compile Include="ReplacedDepletedSplits.cs" />
+    <Compile Include="RescueGameOverAppliance.cs" />
+    <Compile Include="ResetDurationAtNight.cs" />
+    <Compile Include="ResetEffects.cs" />
+    <Compile Include="ResolveCustomerAssignments.cs" />
+    <Compile Include="ResolveStatusChanges.cs" />
+    <Compile Include="RestartDayPopup.cs" />
+    <Compile Include="RestrictDuration.cs" />
+    <Compile Include="RestrictDurationByRequirement.cs" />
+    <Compile Include="RestrictProgressVisibility.cs" />
+    <Compile Include="RetrieveBlueprint.cs" />
+    <Compile Include="SatisfySimilarOrders.cs" />
+    <Compile Include="SaveConveyors.cs" />
+    <Compile Include="SaveRotatingConveyors.cs" />
+    <Compile Include="SaveVariableProviders.cs" />
+    <Compile Include="SCardActionDetails.cs" />
+    <Compile Include="SCheatInstantProcesses.cs" />
+    <Compile Include="SCheatNoBadProcesses.cs" />
+    <Compile Include="SCheatNoLosing.cs" />
+    <Compile Include="SCheatNoPatienceDecrease.cs" />
+    <Compile Include="SCheatNoProcesses.cs" />
+    <Compile Include="SDay.cs" />
+    <Compile Include="ServeDishAchievement.cs" />
+    <Compile Include="SetEatingTimeFactor.cs" />
+    <Compile Include="SetEnabledAfterDuration.cs" />
+    <Compile Include="SetupInteractProxies.cs" />
+    <Compile Include="SFixedSeed.cs" />
+    <Compile Include="SGameLossReason.cs" />
+    <Compile Include="SGameOver.cs" />
+    <Compile Include="SGameplayMarker.cs" />
+    <Compile Include="SGlobalStatus.cs" />
+    <Compile Include="SGlobalStatusList.cs" />
+    <Compile Include="ShopBuilder\CreateShopOptions.cs" />
+    <Compile Include="ShopBuilder\CShopBuilderOption.cs" />
+    <Compile Include="ShopBuilder\CShopStaple.cs" />
+    <Compile Include="ShopBuilder\Filters\FilterBlueprintUpgraders.cs" />
+    <Compile Include="ShopBuilder\Filters\FilterByRequiredAppliances.cs" />
+    <Compile Include="ShopBuilder\Filters\FilterByRequiredCourse.cs" />
+    <Compile Include="ShopBuilder\Filters\FilterByTheme.cs" />
+    <Compile Include="ShopBuilder\Filters\TagStaples.cs" />
+    <Compile Include="ShopBuilder\Filters\TagStapleWhenMissing.cs" />
+    <Compile Include="ShopBuilder\ShopBuilderApplianceInfo.cs" />
+    <Compile Include="ShopBuilder\ShopBuilderFilter.cs" />
+    <Compile Include="ShopBuilder\ShopOptionGroup.cs" />
+    <Compile Include="ShopBuilder\ShopStapleType.cs" />
+    <Compile Include="ShowPingedApplianceInfo.cs" />
+    <Compile Include="ShowPingedBlueprintDeskInfo.cs" />
+    <Compile Include="ShowPingedCabinetInfo.cs" />
+    <Compile Include="SIsDayFirstUpdate.cs" />
+    <Compile Include="SIsDayTime.cs" />
+    <Compile Include="SIsNightFirstUpdate.cs" />
+    <Compile Include="SIsNightTime.cs" />
+    <Compile Include="SIsRestartedDay.cs" />
+    <Compile Include="SKitchenLayout.cs" />
+    <Compile Include="SKitchenMarker.cs" />
+    <Compile Include="SKitchenParameters.cs" />
+    <Compile Include="SKitchenStatus.cs" />
+    <Compile Include="SLargestTableSize.cs" />
+    <Compile Include="SLiveSplitStartTime.cs" />
+    <Compile Include="SlowPlayersNearCustomers.cs" />
+    <Compile Include="SMoney.cs" />
+    <Compile Include="SMoneyEarningsTracker.cs" />
+    <Compile Include="SnapMessToTile.cs" />
+    <Compile Include="SpawnMenuAtStand.cs" />
+    <Compile Include="SpawnTableDirt.cs" />
+    <Compile Include="SPerformTableUpdate.cs" />
+    <Compile Include="SPracticeMode.cs" />
+    <Compile Include="SpreadFire.cs" />
+    <Compile Include="SPrepTime.cs" />
+    <Compile Include="SQueueMarker.cs" />
+    <Compile Include="SRequireEffectUpdate.cs" />
+    <Compile Include="SRestaurantStartingName.cs" />
+    <Compile Include="STime.cs" />
+    <Compile Include="StoreBlueprint.cs" />
+    <Compile Include="STutorialMarker.cs" />
+    <Compile Include="STwitchOrderingActive.cs" />
+    <Compile Include="SurrogateCTemporaryApplianceInfo.cs" />
+    <Compile Include="SwitchVariableProvider.cs" />
+    <Compile Include="TableIndicatorView.cs" />
+    <Compile Include="TableUpdatesGroup.cs" />
+    <Compile Include="TableUpdateSystem.cs" />
+    <Compile Include="TakeForCustomerOrders.cs" />
+    <Compile Include="TakeFromBin.cs" />
+    <Compile Include="TeleportFindPartners.cs" />
+    <Compile Include="TeleportItems.cs" />
+    <Compile Include="TeleportItemsView.cs" />
+    <Compile Include="TimeDisplayView.cs" />
+    <Compile Include="TrackLowestPatience.cs" />
+    <Compile Include="Tray.cs" />
+    <Compile Include="TrickTreatStates.cs" />
+    <Compile Include="TriggerActivation.cs" />
+    <Compile Include="TriggerStorageCycle.cs" />
+    <Compile Include="TurnPlantToCompost.cs" />
+    <Compile Include="TwitchNameList.cs" />
+    <Compile Include="UnlockRewardType.cs" />
+    <Compile Include="UnlockSelectPopupView.cs" />
+    <Compile Include="UpdateChairs.cs" />
+    <Compile Include="UpdateConveyCooldowns.cs" />
+    <Compile Include="UpdateCustomerGroupPosition.cs" />
+    <Compile Include="UpdateCustomerGroupSettings.cs" />
+    <Compile Include="UpdateCustomerImpatience.cs" />
+    <Compile Include="UpdateDrinkRequest.cs" />
+    <Compile Include="UpdateQueuePatience.cs" />
+    <Compile Include="UpdateTableDirtyStatus.cs" />
+    <Compile Include="UpdateTakesDuration.cs" />
+    <Compile Include="UseOrderMachine.cs" />
+    <Compile Include="VariableProviderView.cs" />
+    <Compile Include="WaitingGroupSystem.cs" />
+    <Compile Include="WatchCountAchievement.cs" />
+    <Compile Include="WatchTriggerAchievement.cs" />
+    <Compile Include="WaterSeed.cs" />
+    <Compile Include="WaterTankView.cs" />
+    <Compile Include="__JobReflectionRegistrationOutput__1468157827.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kitchen.GameData\Kitchen.GameData.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc57}</Project>
+      <Name>Kitchen.GameData</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.Layouts\Kitchen.Layouts.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc58}</Project>
+      <Name>Kitchen.Layouts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.Networking\Kitchen.Networking.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc5b}</Project>
+      <Name>Kitchen.Networking</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.Persistence\Kitchen.Persistence.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc5c}</Project>
+      <Name>Kitchen.Persistence</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

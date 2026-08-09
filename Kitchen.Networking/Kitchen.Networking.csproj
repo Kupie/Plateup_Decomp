@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{536E7293-EC8B-4E7A-AA33-41103C75BC5B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Kitchen</RootNamespace>
+    <AssemblyName>Kitchen.Networking</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PlatformSettings">
+      <HintPath>..\..\..\PlateUp_Data\Managed\PlatformSettings.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Entities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Entities.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Jobs">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Jobs.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Utility">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Utility.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="INetworkSerializer.cs" />
+    <Compile Include="INetworkTarget.cs" />
+    <Compile Include="INetworkTransport.cs" />
+    <Compile Include="IPlatformSpecificIdentifier.cs" />
+    <Compile Include="NetworkSupport\BaseService.cs" />
+    <Compile Include="NetworkSupport\Compression.cs" />
+    <Compile Include="NetworkSupport\ConnectionType.cs" />
+    <Compile Include="NetworkSupport\HasAvailableNetworkState.cs" />
+    <Compile Include="NetworkSupport\ILiveness.cs" />
+    <Compile Include="NetworkSupport\INetworkService.cs" />
+    <Compile Include="NetworkSupport\INetworkTransportStats.cs" />
+    <Compile Include="NetworkSupport\JoinCode.cs" />
+    <Compile Include="NetworkSupport\JoinCodeHelpers.cs" />
+    <Compile Include="NetworkSupport\NestedNetworkLiveness.cs" />
+    <Compile Include="NetworkSupport\NetworkConnectionMaintainer.cs" />
+    <Compile Include="NetworkSupport\NetworkHelpers.cs" />
+    <Compile Include="NetworkSupport\NetworkLiveness.cs" />
+    <Compile Include="NetworkSupport\NetworkServices.cs" />
+    <Compile Include="NetworkSupport\NetworkState.cs" />
+    <Compile Include="NetworkSupport\NetworkTargetDescription.cs" />
+    <Compile Include="NetworkSupport\NetworkTransportStats.cs" />
+    <Compile Include="NetworkSupport\PacketDeliveryOption.cs" />
+    <Compile Include="NetworkSupport\PlatformState.cs" />
+    <Compile Include="NetworkSupport\PlatformStateFailedReason.cs" />
+    <Compile Include="NetworkSupport\RemoteTime.cs" />
+    <Compile Include="NetworkSupport\SessionState.cs" />
+    <Compile Include="NetworkSupport\TransportConnectionStatus.cs" />
+    <Compile Include="NetworkSupport\TransportSendResult.cs" />
+    <Compile Include="NetworkSupport\TransportSendStatus.cs" />
+    <Compile Include="NonNetworkedTarget.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SerializationWorld.cs" />
+    <Compile Include="Serializers\MessagePackSerializer.cs" />
+    <Compile Include="Serializers\SerialisationHelpers.cs" />
+    <Compile Include="Transports\BaseNetworkTransport.cs" />
+    <Compile Include="Transports\LobbyNetworkTransport.cs" />
+    <Compile Include="Transports\LobbyTransportStatus.cs" />
+    <Compile Include="WorldSerializer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kitchen.MessagePack\Kitchen.MessagePack.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc59}</Project>
+      <Name>Kitchen.MessagePack</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

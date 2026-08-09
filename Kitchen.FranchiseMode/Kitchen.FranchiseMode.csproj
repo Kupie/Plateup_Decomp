@@ -1,0 +1,254 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{536E7293-EC8B-4E7A-AA33-41103C75BC56}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Kitchen</RootNamespace>
+    <AssemblyName>Kitchen.FranchiseMode</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Controllers">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Controllers.dll</HintPath>
+    </Reference>
+    <Reference Include="Kitchen.Common">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Kitchen.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="MessagePack.Annotations">
+      <HintPath>..\..\..\PlateUp_Data\Managed\MessagePack.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="PlatformSettings">
+      <HintPath>..\..\..\PlateUp_Data\Managed\PlatformSettings.dll</HintPath>
+    </Reference>
+    <Reference Include="ShapesRuntime">
+      <HintPath>..\..\..\PlateUp_Data\Managed\ShapesRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Sirenix.Utilities.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\PlateUp_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Burst.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Entities">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Entities.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Jobs">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Jobs.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>..\..\..\PlateUp_Data\Managed\UnityEngine.VFXModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Utility">
+      <HintPath>..\..\..\PlateUp_Data\Managed\Utility.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="$BurstDirectCallInitializer.cs" />
+    <Compile Include="AbandonSavePopup.cs" />
+    <Compile Include="AcceptExp.cs" />
+    <Compile Include="AcceptIntoInbox.cs" />
+    <Compile Include="AchievementTrackView.cs" />
+    <Compile Include="ActivateBeginSelector.cs" />
+    <Compile Include="AssignBedrooms.cs" />
+    <Compile Include="BeginRestaurant.cs" />
+    <Compile Include="CardScrapperView.cs" />
+    <Compile Include="CardSelectorView.cs" />
+    <Compile Include="CAvailableFranchises.cs" />
+    <Compile Include="CBedroomPart.cs" />
+    <Compile Include="CCanBePetted.cs" />
+    <Compile Include="CContractChoice.cs" />
+    <Compile Include="CDishSource.cs" />
+    <Compile Include="CExpGrantAppliance.cs" />
+    <Compile Include="CFranchiseCardViewer.cs" />
+    <Compile Include="CFranchiseKitchenIndicator.cs" />
+    <Compile Include="CFranchiseKitchenTutorialPrompt.cs" />
+    <Compile Include="CFranchiseNonKitchenItem.cs" />
+    <Compile Include="CFranchiseScrapper.cs" />
+    <Compile Include="CFranchiseTutorialIndicator.cs" />
+    <Compile Include="CFranchiseTutorialPrompt.cs" />
+    <Compile Include="CItemPedestal.cs" />
+    <Compile Include="CleanUpItems.cs" />
+    <Compile Include="ContractBubbleView.cs" />
+    <Compile Include="ContractChoiceView.cs" />
+    <Compile Include="CProvidesLoadoutItem.cs" />
+    <Compile Include="CrateInboxView.cs" />
+    <Compile Include="CratesProvideLoadout.cs" />
+    <Compile Include="CreateBedrooms.cs" />
+    <Compile Include="CreateContractRoom.cs" />
+    <Compile Include="CreateDishOptions.cs" />
+    <Compile Include="CreateExpGrants.cs" />
+    <Compile Include="CreateFranchise.cs" />
+    <Compile Include="CreateFranchiseKitchen.cs" />
+    <Compile Include="CreateGarage.cs" />
+    <Compile Include="CreateGreenhouse.cs" />
+    <Compile Include="CreateItemReturns.cs" />
+    <Compile Include="CreateLayoutHelper.cs" />
+    <Compile Include="CreateLayoutSlots.cs" />
+    <Compile Include="CreateLoadoutRoom.cs" />
+    <Compile Include="CreateLocationsRoom.cs" />
+    <Compile Include="CreateOffice.cs" />
+    <Compile Include="CreatePermanentGarageUpgrade.cs" />
+    <Compile Include="CreatePets.cs" />
+    <Compile Include="CreateSeasonalDecorations.cs" />
+    <Compile Include="CreateSeededRuns.cs" />
+    <Compile Include="CreateStatsRoom.cs" />
+    <Compile Include="CreateTutorialTrigger.cs" />
+    <Compile Include="CreateWorkshop.cs" />
+    <Compile Include="CRequestZoneSwitch.cs" />
+    <Compile Include="CSeededRunInfo.cs" />
+    <Compile Include="CShowFunctionMode.cs" />
+    <Compile Include="CWorkshopActivateButton.cs" />
+    <Compile Include="CWorkshopInput.cs" />
+    <Compile Include="CWorkshopMachine.cs" />
+    <Compile Include="CZonedEntity.cs" />
+    <Compile Include="DestroyDuplicatedCrates.cs" />
+    <Compile Include="DishChoiceView.cs" />
+    <Compile Include="ExpTrackView.cs" />
+    <Compile Include="FindWorkshopOutput.cs" />
+    <Compile Include="FixDuplicatedFranchises.cs" />
+    <Compile Include="FixedDishView.cs" />
+    <Compile Include="FranchiseCardSetBubbleView.cs" />
+    <Compile Include="FranchiseCardSetView.cs" />
+    <Compile Include="FranchiseCleanupSystem.cs" />
+    <Compile Include="FranchiseFirstFrameSystem.cs" />
+    <Compile Include="FranchiseKitchenRecipeView.cs" />
+    <Compile Include="FranchiseSystem.cs" />
+    <Compile Include="GetBestSpeedrun.cs" />
+    <Compile Include="GrantLevelUpgrades.cs" />
+    <Compile Include="GrantUpgrades.cs" />
+    <Compile Include="GreenhouseLightingComponent.cs" />
+    <Compile Include="HandleFranchiseQuitEvent.cs" />
+    <Compile Include="HandleLayoutRequests.cs" />
+    <Compile Include="HandleZoneSwitch.cs" />
+    <Compile Include="HeatSelectorView.cs" />
+    <Compile Include="HideTableIndicators.cs" />
+    <Compile Include="LayoutChoiceView.cs" />
+    <Compile Include="LayoutSeed.cs" />
+    <Compile Include="LoadLocationView.cs" />
+    <Compile Include="LoadoutPedestalView.cs" />
+    <Compile Include="LobbyPositionAnchors.cs" />
+    <Compile Include="LockScrapper.cs" />
+    <Compile Include="ManageContractInfoPanels.cs" />
+    <Compile Include="ManageFranchiseCardSetIndicators.cs" />
+    <Compile Include="ManageFranchiseKitchenIndicators.cs" />
+    <Compile Include="ManageFranchiseTutorialIndicators.cs" />
+    <Compile Include="ManageSeededRunInfoIndicators.cs" />
+    <Compile Include="PetCatInteraction.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PutDishesBackIntoCabinet.cs" />
+    <Compile Include="RebuildKitchen.cs" />
+    <Compile Include="RemoveShoesAtGameOver.cs" />
+    <Compile Include="RequestKitchenUpdates.cs" />
+    <Compile Include="ReturnOrphanedHeldAppliances.cs" />
+    <Compile Include="RoamPets.cs" />
+    <Compile Include="SBeginGameSelector.cs" />
+    <Compile Include="ScrapFranchiseAfterDuration.cs" />
+    <Compile Include="SDishPedestal.cs" />
+    <Compile Include="SeededRunIndicatorView.cs" />
+    <Compile Include="SeedInfoView.cs" />
+    <Compile Include="SelectHeatLevel.cs" />
+    <Compile Include="SelectSetting.cs" />
+    <Compile Include="SendCatsToWait.cs" />
+    <Compile Include="SetDefaultSettingSelector.cs" />
+    <Compile Include="SetDishPedestalOverride.cs" />
+    <Compile Include="SetInteractionMode.cs" />
+    <Compile Include="SetSeededRunOverride.cs" />
+    <Compile Include="SettingSelectorView.cs" />
+    <Compile Include="SetUpItems.cs" />
+    <Compile Include="SFixedDishPedestal.cs" />
+    <Compile Include="SFranchiseMarker.cs" />
+    <Compile Include="SFranchiseSelector.cs" />
+    <Compile Include="ShowPingedCrateInfo.cs" />
+    <Compile Include="SLayoutPedestal.cs" />
+    <Compile Include="SLoadoutStatus.cs" />
+    <Compile Include="SpeedrunBoardView.cs" />
+    <Compile Include="SPetsHaveBeenSummoned.cs" />
+    <Compile Include="SPrimaryDish.cs" />
+    <Compile Include="SSeededLayoutPedestal.cs" />
+    <Compile Include="SSelectedLayoutPedestal.cs" />
+    <Compile Include="StartGameTextView.cs" />
+    <Compile Include="SummonPetsForFood.cs" />
+    <Compile Include="SWorkshopOutput.cs" />
+    <Compile Include="ToggleCardViewer.cs" />
+    <Compile Include="ToggleFranchiseSelector.cs" />
+    <Compile Include="TrackSlots.cs" />
+    <Compile Include="TriggerWorkshopCrafting.cs" />
+    <Compile Include="UpdateDefaultHeat.cs" />
+    <Compile Include="UpdateLoadoutStatus.cs" />
+    <Compile Include="UpgradesTrackView.cs" />
+    <Compile Include="WorkshopActivatorView.cs" />
+    <Compile Include="WorkshopMachineView.cs" />
+    <Compile Include="WorkshopOutputView.cs" />
+    <Compile Include="ZoneSwitchTriggers.cs" />
+    <Compile Include="__JobReflectionRegistrationOutput__34613214.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kitchen.GameData\Kitchen.GameData.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc57}</Project>
+      <Name>Kitchen.GameData</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.Layouts\Kitchen.Layouts.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc58}</Project>
+      <Name>Kitchen.Layouts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kitchen.Persistence\Kitchen.Persistence.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc5c}</Project>
+      <Name>Kitchen.Persistence</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\KitchenMode\KitchenMode.csproj">
+      <Project>{536e7293-ec8b-4e7a-aa33-41103c75bc62}</Project>
+      <Name>KitchenMode</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
