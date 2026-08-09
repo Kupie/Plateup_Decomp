@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A30D06FE-F45A-4175-8442-B1BD5149AFA8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Assembly-CSharp</RootNamespace>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Discord.GameSDK">
+      <HintPath>..\..\PlateUp_Data\Managed\Discord.GameSDK.dll</HintPath>
+    </Reference>
+    <Reference Include="Photon3Unity3D">
+      <HintPath>..\..\PlateUp_Data\Managed\Photon3Unity3D.dll</HintPath>
+    </Reference>
+    <Reference Include="ShapesRuntime">
+      <HintPath>..\..\PlateUp_Data\Managed\ShapesRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\PlateUp_Data\Managed\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\PlateUp_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>..\..\PlateUp_Data\Managed\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>..\..\PlateUp_Data\Managed\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\PlateUp_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>..\..\PlateUp_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\PlateUp_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BlitOutlineFeature.cs" />
+    <Compile Include="BlitRenderTargetFeature.cs" />
+    <Compile Include="ConsoleProDebug.cs" />
+    <Compile Include="FlyingWormConsole3\ConsoleProRemoteServer.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\BaseChannel.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\ConnectionRequest.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\ConnectionRequestResult.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\ConnectionState.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\ConnectRequestResult.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\DeliveryMethod.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\DisconnectInfo.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\DisconnectReason.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\DisconnectResult.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\EventBasedNatPunchListener.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\EventBasedNetListener.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\IDeliveryEventListener.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\INatPunchListener.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\INetEventListener.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\INetLogger.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\INtpEventListener.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\InvalidPacketException.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\IPv6Mode.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Layers\Crc32cLayer.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Layers\PacketLayerBase.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Layers\XorEncryptLayer.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\LocalAddrType.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NatAddressType.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NatPunchModule.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetConnectAcceptPacket.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetConnectRequestPacket.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetConstants.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetDebug.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetEvent.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetLogLevel.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetManager.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetPacket.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetPacketPool.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetPacketReader.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetPeer.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetSocket.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetStatistics.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\NetUtils.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\PacketProperty.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\ReliableChannel.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\SequencedChannel.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\ShutdownResult.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\TooBigPacketException.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\UnconnectedMessageType.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\CRC32C.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\FastBitConverter.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\INetSerializable.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\InvalidTypeException.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\NetDataReader.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\NetDataWriter.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\NetPacketProcessor.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\NetSerializer.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\NtpLeapIndicator.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\NtpMode.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\NtpPacket.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\NtpRequest.cs" />
+    <Compile Include="FlyingWormConsole3\LiteNetLib\Utils\ParseException.cs" />
+    <Compile Include="GenerateOutlineFeature.cs" />
+    <Compile Include="Photon\Chat\AuthenticationValues.cs" />
+    <Compile Include="Photon\Chat\ChannelCreationOptions.cs" />
+    <Compile Include="Photon\Chat\ChannelWellKnownProperties.cs" />
+    <Compile Include="Photon\Chat\ChatAppSettings.cs" />
+    <Compile Include="Photon\Chat\ChatChannel.cs" />
+    <Compile Include="Photon\Chat\ChatClient.cs" />
+    <Compile Include="Photon\Chat\ChatDisconnectCause.cs" />
+    <Compile Include="Photon\Chat\ChatEventCode.cs" />
+    <Compile Include="Photon\Chat\ChatOperationCode.cs" />
+    <Compile Include="Photon\Chat\ChatParameterCode.cs" />
+    <Compile Include="Photon\Chat\ChatPeer.cs" />
+    <Compile Include="Photon\Chat\ChatState.cs" />
+    <Compile Include="Photon\Chat\ChatUserStatus.cs" />
+    <Compile Include="Photon\Chat\CustomAuthenticationType.cs" />
+    <Compile Include="Photon\Chat\ErrorCode.cs" />
+    <Compile Include="Photon\Chat\IChatClientListener.cs" />
+    <Compile Include="Photon\Chat\ParameterCode.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Shapes\AmmoBar.cs" />
+    <Compile Include="Shapes\ChargeBar.cs" />
+    <Compile Include="Shapes\Compass.cs" />
+    <Compile Include="Shapes\Crosshair.cs" />
+    <Compile Include="Shapes\Decayer.cs" />
+    <Compile Include="Shapes\FpsController.cs" />
+    <Compile Include="Shapes\ImmediateModeColorDiscs.cs" />
+    <Compile Include="Shapes\ImmediateModeShapeDrawer.cs" />
+    <Compile Include="VertexColourFeature.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
